@@ -1,0 +1,261 @@
+# Sutapa Das: full site text
+
+Instructional designer, e-learning developer, learning designer and trainer in Hyderabad, India. Tools listed on the site are platforms she uses, not clients she has worked with.
+
+---
+
+# Home
+URL: https://YOUR-DOMAIN-HERE.com/
+
+
+## Learning that teaches , even when I'm not in the room.
+Learning Designer specializing in AI-assisted instruction, bridging applied practice and emerging ed-tech innovation.
+- Instructional Designer
+- E-Learning Developer
+- Learning Designer
+- Trainer
+
+## Where would you like to start?
+
+---
+
+# About
+URL: https://YOUR-DOMAIN-HERE.com/about.html
+
+
+## Hi, I'm Sutapa.
+I started in the classroom, working across K-12 schools for many years. Planning curriculum, building assessments and conducting training sessions and seminars for colleagues gradually led me towards instructional design.
+Today I design and deliver meaningful course content and training for teachers and learners, from certification courses to AI-assisted microlessons.
+I aim to drive better learning outcomes by designing purposeful, learner-centred experiences that motivate learners and improve their performance.
+- English
+- Hindi
+- Bengali
+
+---
+
+# Formats
+URL: https://YOUR-DOMAIN-HERE.com/formats.html
+
+
+## Four learning formats, one design process.
+I plan, build and deliver learning in the format the learner needs. Pick a format to see how I work and what I use.
+
+## Certification Course Design
+
+## Live webinar
+
+## Screencast Studio
+
+## AI-based microlesson
+
+## What I do
+I begin with a training needs analysis (TNA / TNI), design the full certification course module by module, deliver it through virtual live classes and in-person sessions, and assess learners so they are certified at the end.
+
+## Theories and frameworks
+
+## Tools
+
+## What I do
+Every week I run a 60-minute live session planned around clear learning objectives. I structure it with Gagné's Nine Events, keep adult learners involved with polls and interaction, and gather feedback afterwards to improve the next one.
+
+## Theories and frameworks
+
+## Tools
+
+## What I do
+In my Screencast Studio, I turn a lesson into a narrated screen recording: slides or software on screen, my webcam in the corner and my voice guiding every step. I use Action Mapping to focus each lesson on what learners need to do, then add virtual activities and knowledge checks so they can practise and learn self-paced, in their own time.
+
+## Theories and frameworks
+
+## Tools
+
+## What I do
+I script speaker notes with AI, review the output critically, narrate with a cloned version of my own voice, then sync everything with the slides and record the finished lesson. Each lesson is built around one outcome, using Microlearning and Action Mapping.
+
+## Theories and frameworks
+
+## Tools
+
+## My workflow
+- Draft speaker notes with AI
+- Review and correct the output
+- Generate narration in my cloned voice
+- Sync narration with the slide deck
+- Screen-record in Cap or Camtasia
+
+---
+
+# Handouts
+URL: https://YOUR-DOMAIN-HERE.com/handouts.html
+
+
+## After every webinar, a handout learners can actually use.
+For each session I build an interactive web page on the same topic. People who attended can revisit it. People who missed the session can work through it and get the full idea of what was discussed.
+
+## Handout link goes here
+An interactive page built from one of my webinar sessions.
+
+## Handout link goes here
+An interactive page built from one of my webinar sessions.
+
+## Handout link goes here
+An interactive page built from one of my webinar sessions.
+
+---
+
+# Services
+URL: https://YOUR-DOMAIN-HERE.com/services.html
+
+
+## How I can help your learners.
+Ten ways to work together. Each one shows who it suits and who it is meant to teach.
+
+## Educational content creation
+Lesson content, slide decks, worksheets and explainers written around clear learning objectives. I use AI to speed up drafting, then check every line for accuracy, tone and level.
+Best for
+Schools, coaching academies, EdTech start-ups and training teams that need dependable content on a deadline.
+Learners
+School students, college learners and working adults.
+Planning a lesson: writing down the learning objective and outline before drafting the content. Photo by Vitaly Gariev on Unsplash .
+
+## Curriculum design
+Term plans, course outlines and module maps built from a needs analysis, Bloom's Taxonomy and ADDIE, so every lesson leads to an outcome you can measure.
+Best for
+Schools, teacher-training institutes and academies launching or rebuilding a programme.
+Learners
+Students and teachers in training who move through the course in sequence.
+
+## Curriculum and content review
+A careful read of your existing material for alignment, clarity, assessment quality and engagement. You get clear, practical feedback and suggested fixes, not a vague opinion.
+Best for
+Publishers, schools and L&D teams with content that already exists but is not working as well as it should.
+Learners
+Anyone who uses the material today, from classroom learners to new hires.
+
+## In-person training sessions
+Hands-on workshops and teacher-training sessions shaped by Gagné's Nine Events and adult learning principles, with discussion, practice and feedback built in.
+Best for
+Schools, colleges and organisations that want a facilitator in the room.
+Learners
+Teachers, new hires and working professionals who learn best by doing.
+
+## Live webinars and virtual training
+Interactive online sessions with polls, shared boards and quick checks, planned around learning objectives and followed by a feedback round.
+Best for
+Training teams, EdTech platforms and communities that run regular online sessions.
+Learners
+Remote teams, teachers and adult learners joining from anywhere.
+
+## Screencast Studio video lessons
+Narrated screen recordings with webcam and voice, plus knowledge checks, for software walkthroughs, how-to training and self-paced lessons.
+Best for
+Teams that need repeatable training videos without a film crew.
+Learners
+New hires, teachers and self-paced learners who need to watch, pause and practise.
+
+## AI-assisted microlessons
+Short, single-outcome lessons scripted with AI, reviewed by me and narrated with AI voice tools, ready to publish in a few minutes of learner time.
+Best for
+EdTech teams and L&D groups that want more content, faster, without losing quality.
+Learners
+Busy professionals and mobile learners who study in short bursts.
+
+## Interactive handouts and web tools
+After a session, I turn the topic into an interactive web page that learners can click through, so the learning continues after the call ends.
+Best for
+Trainers, webinar hosts and communities who want their sessions to keep working.
+Learners
+Attendees who want to revisit the session and people who missed it.
+
+## Assessment and feedback design
+Quizzes, rubrics, Google Forms checks and feedback loops, with evaluation planned using Kirkpatrick's four levels so you can see what changed.
+Best for
+Schools, certification programmes and training teams that need fair, useful assessment.
+Learners
+Students and certification candidates who need to know how they are doing.
+
+## Training needs analysis
+Surveys, interviews and gap analysis that turn a vague problem into clear learning objectives, before any content is built.
+Best for
+HR and L&D teams and school leaders planning staff development.
+Learners
+The staff and teachers whose skill gaps the analysis uncovers.
+
+## Need something that isn't listed?
+I create tailored content shaped around your audience, your goals and the tools your team already uses. Tell me what you need and we will work out the right format.
+
+---
+
+# Theories and Frameworks
+URL: https://YOUR-DOMAIN-HERE.com/theories-and-frameworks.html
+
+
+## Connect the need, the design, the learner, the tools and the proof.
+- 1 Learning need Needs analysis and objectives
+- 2 Purposeful design Frameworks guide every choice
+- 3 Learner engagement Activities, polls, practice
+- 4 Practical tools The right tool for the format
+- 5 Evaluation Feedback and data close the loop
+- ADDIE
+- SAM
+- Bloom's Taxonomy
+- Gagné's Nine Events
+- Action Mapping
+- Kirkpatrick's 4 Levels
+- Andragogy
+- TNA / TNI
+- Microlearning
+
+---
+
+# Experience
+URL: https://YOUR-DOMAIN-HERE.com/experience.html
+
+
+## From classrooms to course design.
+
+## Instructional Designer & Trainer
+- Design and develop teacher-training courses using ADDIE, Bloom's Taxonomy and Gagné's Nine Events, in collaboration with subject matter experts.
+- Build blended and self-paced content, from storyboard to published module, and deliver live training and weekly webinars.
+- Produce AI-based microlessons with AI-assisted scripting and voice-cloned narration, and create interactive handouts after webinars.
+- Evaluate training with Kirkpatrick's 4 Levels and improve courses using learner data.
+
+## Freelance Professional Trainer
+- Delivered live communication-skills training to adult learners, one-to-one and in groups, tailored to each learner's goals.
+
+## Educator
+- Designed curriculum and assessments, and worked in the examination department.
+- Moved classroom delivery fully online during the pandemic.
+- Led staff training sessions on LMS adoption and classroom communication, based on a training needs analysis.
+- Mentored junior teachers and designed assessment frameworks used in performance reviews.
+
+---
+
+# Education
+URL: https://YOUR-DOMAIN-HERE.com/education.html
+
+
+## The qualifications behind the work.
+Degrees and certifications in education, teaching and training.
+- Postgraduate degree M.A. Indira Gandhi National Open University 2020 – 2022
+- Professional degree B.Ed. West Bengal University of Teachers' Training, Education Planning & Administration 2018 – 2020
+- Undergraduate degree B.A. University of North Bengal 2011 – 2014
+- Certification TEFL / TESOL Diploma, 150 hours. American College of Teachers and Trainers 2025
+
+---
+
+# Get in Touch
+URL: https://YOUR-DOMAIN-HERE.com/contact.html
+
+
+## Let's design something learners finish.
+Tell me what you are working on. Your message goes straight to my inbox and I will reply personally.
+
+## Other ways to reach me
+Prefer your own app? Find me here.
+- LinkedIn Connect or send me a message (opens in a new tab)
+
+---
+
+# Tools used daily
+Articulate 360, Adobe Captivate, Camtasia, Cap, Canva, Prezi, Napkin AI, Padlet, Mentimeter, MindMeister, HeyGen, ElevenLabs, OpenVox, ChatGPT, Claude, Gemini, Hugging Face, GitHub, Zoom, Google Workspace.

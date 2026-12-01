@@ -1,0 +1,50 @@
+# Sutapa Das
+
+> Instructional designer, e-learning developer, learning designer and trainer based in Hyderabad, India. Specialises in AI-assisted instruction: courses, live webinars, narrated screencasts and AI-generated microlessons for teachers and workplace learners. Open to learning design and EdTech roles, and available for freelance projects.
+
+Sutapa worked as an educator in K-12 schools before moving into teacher-training and instructional design at KCITE, Hyderabad (2025 to present). She works with ADDIE, Bloom's Taxonomy, Gagne's Nine Events, Action Mapping, Kirkpatrick's four levels, andragogy and training needs analysis. Languages: English, Hindi, Bengali.
+
+## Pages
+- [Home](https://YOUR-DOMAIN-HERE.com/): Instructional designer, e-learning developer and trainer in Hyderabad. Courses, webinars, screencasts and AI-assisted microlessons for teachers and workplace learners.
+- [About](https://YOUR-DOMAIN-HERE.com/about.html): Meet Sutapa Das, a learning designer and trainer in Hyderabad who builds learner-centred courses, webinars and AI-assisted microlessons.
+- [Formats](https://YOUR-DOMAIN-HERE.com/formats.html): Four learning formats I design and deliver: certification courses, weekly live webinars, Screencast Studio video lessons and AI-based microlessons.
+- [Handouts](https://YOUR-DOMAIN-HERE.com/handouts.html): After every webinar I build an interactive web handout so attendees can revisit it and absentees can catch up.
+- [Services](https://YOUR-DOMAIN-HERE.com/services.html): Ten instructional design and training services: content creation, curriculum design, reviews, workshops, webinars, microlessons and assessment.
+- [Theories and Frameworks](https://YOUR-DOMAIN-HERE.com/theories-and-frameworks.html): How I connect the learning need, purposeful design, the learner, the tools and the proof of results.
+- [Experience](https://YOUR-DOMAIN-HERE.com/experience.html): Work experience of Sutapa Das: instructional designer and trainer at KCITE Hyderabad, freelance trainer and school educator.
+- [Education](https://YOUR-DOMAIN-HERE.com/education.html): M.A., B.Ed., B.A. and a 150-hour TEFL/TESOL diploma.
+- [Get in Touch](https://YOUR-DOMAIN-HERE.com/contact.html): Tell me what you are working on. Contact Sutapa Das about learning design, training or EdTech roles.
+
+## Optional
+- [Full site text in one file](https://YOUR-DOMAIN-HERE.com/llms-full.txt): all page content in plain text for AI assistants.
+- [Sitemap](https://YOUR-DOMAIN-HERE.com/sitemap.xml)
+
+## Services
+- Educational content creation: Lesson content, slide decks, worksheets and explainers written around clear learning objectives. I use AI to speed up drafting, then check every line for accuracy, tone and level. Best for: Schools, coaching academies, EdTech start-ups and training teams that need dependable content on a deadline. Learners: School students, college learners and working adults.
+- Curriculum design: Term plans, course outlines and module maps built from a needs analysis, Bloom's Taxonomy and ADDIE, so every lesson leads to an outcome you can measure. Best for: Schools, teacher-training institutes and academies launching or rebuilding a programme. Learners: Students and teachers in training who move through the course in sequence.
+- Curriculum and content review: A careful read of your existing material for alignment, clarity, assessment quality and engagement. You get clear, practical feedback and suggested fixes, not a vague opinion. Best for: Publishers, schools and L&D teams with content that already exists but is not working as well as it should. Learners: Anyone who uses the material today, from classroom learners to new hires.
+- In-person training sessions: Hands-on workshops and teacher-training sessions shaped by Gagné's Nine Events and adult learning principles, with discussion, practice and feedback built in. Best for: Schools, colleges and organisations that want a facilitator in the room. Learners: Teachers, new hires and working professionals who learn best by doing.
+- Live webinars and virtual training: Interactive online sessions with polls, shared boards and quick checks, planned around learning objectives and followed by a feedback round. Best for: Training teams, EdTech platforms and communities that run regular online sessions. Learners: Remote teams, teachers and adult learners joining from anywhere.
+- Screencast Studio video lessons: Narrated screen recordings with webcam and voice, plus knowledge checks, for software walkthroughs, how-to training and self-paced lessons. Best for: Teams that need repeatable training videos without a film crew. Learners: New hires, teachers and self-paced learners who need to watch, pause and practise.
+- AI-assisted microlessons: Short, single-outcome lessons scripted with AI, reviewed by me and narrated with AI voice tools, ready to publish in a few minutes of learner time. Best for: EdTech teams and L&D groups that want more content, faster, without losing quality. Learners: Busy professionals and mobile learners who study in short bursts.
+- Interactive handouts and web tools: After a session, I turn the topic into an interactive web page that learners can click through, so the learning continues after the call ends. Best for: Trainers, webinar hosts and communities who want their sessions to keep working. Learners: Attendees who want to revisit the session and people who missed it.
+- Assessment and feedback design: Quizzes, rubrics, Google Forms checks and feedback loops, with evaluation planned using Kirkpatrick's four levels so you can see what changed. Best for: Schools, certification programmes and training teams that need fair, useful assessment. Learners: Students and certification candidates who need to know how they are doing.
+- Training needs analysis: Surveys, interviews and gap analysis that turn a vague problem into clear learning objectives, before any content is built. Best for: HR and L&D teams and school leaders planning staff development. Learners: The staff and teachers whose skill gaps the analysis uncovers.
+
+## Tools
+Articulate 360, Adobe Captivate, Camtasia, Cap, Canva, Prezi, Napkin AI, Padlet, Mentimeter, MindMeister, HeyGen, ElevenLabs, OpenVox, ChatGPT, Claude, Gemini, Zoom, Google Workspace.
+
+## Experience
+- Instructional Designer and Trainer, KCITE, Hyderabad (2025 to present)
+- Freelance Professional Trainer, Planet Spark (Jun to Nov 2025)
+- Educator, K-12 schools (2017 to 2025)
+
+## Education
+- M.A., Indira Gandhi National Open University (2020 to 2022)
+- B.Ed., West Bengal University of Teachers' Training, Education Planning and Administration (2018 to 2020)
+- B.A., University of North Bengal (2011 to 2014)
+- Diploma in TEFL/TESOL, 150 hours, American College of Teachers and Trainers (2025)
+
+## Contact
+- Contact form: https://YOUR-DOMAIN-HERE.com/contact.html
+- LinkedIn: https://www.linkedin.com/in/sutapa-das-038153209/
