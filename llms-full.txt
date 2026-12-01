@@ -1,6 +1,6 @@
 # Sutapa Das: full site text
 
-Instructional designer, e-learning developer, learning designer and trainer in Hyderabad, India. Tools listed on the site are platforms she uses, not clients she has worked with.
+Instructional designer, e-learning developer, learning designer and trainer in Hyderabad, India. The tools listed on the site are the ones she uses in her work, from educational research to designing and building learning.
 
 ---
 
@@ -257,5 +257,5 @@ Prefer your own app? Find me here.
 
 ---
 
-# Tools used daily
+# Toolkit
 Articulate 360, Adobe Captivate, Camtasia, Cap, Canva, Prezi, Napkin AI, Padlet, Mentimeter, MindMeister, HeyGen, ElevenLabs, OpenVox, ChatGPT, Claude, Gemini, Hugging Face, GitHub, Zoom, Google Workspace.
