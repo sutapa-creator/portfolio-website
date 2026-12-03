@@ -24,12 +24,23 @@ URL: https://YOUR-DOMAIN-HERE.com/about.html
 
 
 ## Hi, I'm Sutapa.
-I started in the classroom, working across K-12 schools for many years. Planning curriculum, building assessments and conducting training sessions and seminars for colleagues gradually led me towards instructional design.
-Today I design and deliver meaningful course content and training for teachers and learners, from certification courses to AI-assisted microlessons.
+I started in the classroom, working across K-12 schools for years. Planning lessons and curriculum, building assessments and conducting upskilling sessions and seminars for co-workers gradually led me towards instructional design.
+Today, I design and deliver meaningful course content and training for educators and school leaders, from certification courses to AI-assisted microlessons.
 I aim to drive better learning outcomes by designing purposeful, learner-centred experiences that motivate learners and improve their performance.
 - English
 - Hindi
 - Bengali
+
+### Classroom Grounded
+teaching experience that shapes how I design for teachers and teams
+
+### Multi-Format Design
+
+### Frameworks I Design
+course frameworks built from scratch around each training need, grounded in ADDIE, SAM, Action Mapping, Kirkpatrick, Phillips ROI and the Success Case Method
+
+### AI Fluent
+AI-based modules, microlessons and video design, with cloned-voice narration
 
 ---
 
@@ -39,6 +50,7 @@ URL: https://YOUR-DOMAIN-HERE.com/formats.html
 
 ## Four learning formats, one design process.
 I plan, build and deliver learning in the format the learner needs. Pick a format to see how I work and what I use.
+Tap a format to see how I work.
 
 ## Certification Course Design
 
@@ -111,75 +123,75 @@ URL: https://YOUR-DOMAIN-HERE.com/services.html
 Ten ways to work together. Each one shows who it suits and who it is meant to teach.
 
 ## Educational content creation
-Lesson content, slide decks, worksheets and explainers written around clear learning objectives. I use AI to speed up drafting, then check every line for accuracy, tone and level.
+Learning content, slide decks, worksheets and explainers written around clear learning objectives. I use AI to speed up drafting, then check every line for accuracy, tone and level.
 Best for
-Schools, coaching academies, EdTech start-ups and training teams that need dependable content on a deadline.
+EdTech companies, corporate L&D or talent development teams and educational institutions that need dependable content on a deadline.
 Learners
-School students, college learners and working adults.
+Professionals at every level.
 Planning a lesson: writing down the learning objective and outline before drafting the content. Photo by Vitaly Gariev on Unsplash .
 
 ## Curriculum design
-Term plans, course outlines and module maps built from a needs analysis, Bloom's Taxonomy and ADDIE, so every lesson leads to an outcome you can measure.
+Programme plans, course outlines and module maps built from a needs analysis, Bloom's Taxonomy and ADDIE, so every lesson leads to an outcome you can measure.
 Best for
-Schools, teacher-training institutes and academies launching or rebuilding a programme.
+Corporate L&D or talent development teams, EdTech companies and educational institutions launching or rebuilding a programme.
 Learners
-Students and teachers in training who move through the course in sequence.
+Professionals who move through the programme in sequence.
 
 ## Curriculum and content review
 A careful read of your existing material for alignment, clarity, assessment quality and engagement. You get clear, practical feedback and suggested fixes, not a vague opinion.
 Best for
-Publishers, schools and L&D teams with content that already exists but is not working as well as it should.
+EdTech companies, corporate L&D or talent development teams, publishers and educational institutions with content that already exists but is not working as well as it should.
 Learners
-Anyone who uses the material today, from classroom learners to new hires.
+Professionals who use the material today, from new hires to experienced staff.
 
 ## In-person training sessions
-Hands-on workshops and teacher-training sessions shaped by Gagné's Nine Events and adult learning principles, with discussion, practice and feedback built in.
+Hands-on workshops and training sessions shaped by Gagné's Nine Events and adult learning principles, with discussion, practice and feedback built in.
 Best for
-Schools, colleges and organisations that want a facilitator in the room.
+Corporate L&D or talent development teams, EdTech companies and educational institutions that want a facilitator in the room.
 Learners
-Teachers, new hires and working professionals who learn best by doing.
+Professionals and leaders who learn best by doing.
 
 ## Live webinars and virtual training
 Interactive online sessions with polls, shared boards and quick checks, planned around learning objectives and followed by a feedback round.
 Best for
-Training teams, EdTech platforms and communities that run regular online sessions.
+EdTech companies, corporate L&D or talent development teams, educational institutions and communities that run regular online sessions.
 Learners
-Remote teams, teachers and adult learners joining from anywhere.
+Remote professionals and leaders joining from anywhere.
 
 ## Screencast Studio video lessons
 Narrated screen recordings with webcam and voice, plus knowledge checks, for software walkthroughs, how-to training and self-paced lessons.
 Best for
-Teams that need repeatable training videos without a film crew.
+EdTech companies, corporate L&D or talent development teams and educational institutions that need repeatable training videos without a film crew.
 Learners
-New hires, teachers and self-paced learners who need to watch, pause and practise.
+Professionals and leaders, including new hires, who need to watch, pause and practise.
 
 ## AI-assisted microlessons
 Short, single-outcome lessons scripted with AI, reviewed by me and narrated with AI voice tools, ready to publish in a few minutes of learner time.
 Best for
-EdTech teams and L&D groups that want more content, faster, without losing quality.
+EdTech companies, corporate L&D or talent development teams and educational institutions that want more content, faster, without losing quality.
 Learners
-Busy professionals and mobile learners who study in short bursts.
+Busy professionals who learn in short bursts.
 
 ## Interactive handouts and web tools
 After a session, I turn the topic into an interactive web page that learners can click through, so the learning continues after the call ends.
 Best for
-Trainers, webinar hosts and communities who want their sessions to keep working.
+Trainers, webinar hosts, corporate L&D or talent development teams, EdTech companies and educational institutions who want their sessions to keep working.
 Learners
-Attendees who want to revisit the session and people who missed it.
+Professionals who want to revisit a session and those who missed it.
 
 ## Assessment and feedback design
-Quizzes, rubrics, Google Forms checks and feedback loops, with evaluation planned using Kirkpatrick's four levels so you can see what changed.
+Quizzes, rubrics, Google Forms checks and feedback loops, with evaluation planned using Kirkpatrick's four levels, the Phillips ROI Model and the Success Case Method so you can see what changed.
 Best for
-Schools, certification programmes and training teams that need fair, useful assessment.
+EdTech companies, corporate L&D or talent development teams and educational institutions, including certification programmes, that need fair, useful assessment.
 Learners
-Students and certification candidates who need to know how they are doing.
+Professionals and certification candidates who need to know how they are doing.
 
 ## Training needs analysis
 Surveys, interviews and gap analysis that turn a vague problem into clear learning objectives, before any content is built.
 Best for
-HR and L&D teams and school leaders planning staff development.
+Corporate L&D or talent development teams, HR teams, EdTech companies and educational institutions planning staff development.
 Learners
-The staff and teachers whose skill gaps the analysis uncovers.
+Professionals and leaders whose skill gaps the analysis uncovers.
 
 ## Need something that isn't listed?
 I create tailored content shaped around your audience, your goals and the tools your team already uses. Tell me what you need and we will work out the right format.
@@ -202,6 +214,8 @@ URL: https://YOUR-DOMAIN-HERE.com/theories-and-frameworks.html
 - Gagné's Nine Events
 - Action Mapping
 - Kirkpatrick's 4 Levels
+- Phillips ROI Model
+- Success Case Method
 - Andragogy
 - TNA / TNI
 - Microlearning
@@ -219,9 +233,13 @@ URL: https://YOUR-DOMAIN-HERE.com/experience.html
 - Build blended and self-paced content, from storyboard to published module, and deliver live training and weekly webinars.
 - Produce AI-based microlessons with AI-assisted scripting and voice-cloned narration, and create interactive handouts after webinars.
 - Evaluate training with Kirkpatrick's 4 Levels and improve courses using learner data.
+- Built course frameworks from scratch for different training needs (AI in education, AI in teaching, AI in school leadership and teachers' communication skills), each with four to six course modules and based on established instructional design models.
 
-## Freelance Professional Trainer
-- Delivered live communication-skills training to adult learners, one-to-one and in groups, tailored to each learner's goals.
+## Professional Communication Skill Trainer (Freelance)
+- Delivered live, structured communication-skills training to working adults, one-to-one and in groups, focused on workplace communication.
+- Applied adult learning principles (Andragogy) and facilitation methods to match each professional's communication needs and learning pace.
+- Worked with stakeholders to understand learner background and goals, and used those insights to shape personalised training plans.
+- Acted as the point of contact between learners and the counselling team, passing on learner needs for tailored follow-up and programme recommendations.
 
 ## Educator
 - Designed curriculum and assessments, and worked in the examination department.
