@@ -5,20 +5,20 @@
 Sutapa worked as an educator in K-12 schools before moving into teacher-training and instructional design at KCITE, Hyderabad (2025 to present). She works with ADDIE, Bloom's Taxonomy, Gagne's Nine Events, Kirkpatrick's four levels, the Success Case Method (Brinkerhoff), andragogy and training needs analysis. She also knows Action Mapping and the Phillips ROI Model. Languages: English, Hindi, Bengali.
 
 ## Pages
-- [Home](https://YOUR-DOMAIN-HERE.com/): Instructional designer, e-learning developer and trainer in Hyderabad. Courses, webinars, screencasts and AI-assisted microlessons for teachers and workplace learners.
-- [About](https://YOUR-DOMAIN-HERE.com/about.html): Meet Sutapa Das, a learning designer and trainer in Hyderabad who builds learner-centred courses, webinars and AI-assisted microlessons.
-- [Formats](https://YOUR-DOMAIN-HERE.com/formats.html): Four learning formats I design and deliver: certification courses, live webinars, Screencast Studio video lessons and AI-based microlessons.
-- [Handouts](https://YOUR-DOMAIN-HERE.com/handouts.html): After every webinar I build an interactive web handout so attendees can revisit it and absentees can catch up.
-- [Articulate 360 course sample](https://YOUR-DOMAIN-HERE.com/articulate-sample.html): Self-paced course "Responsible AI Use in the Workplace" built in Articulate 360, with a video walkthrough and design choices.
-- [Services](https://YOUR-DOMAIN-HERE.com/services.html): Ten instructional design and training services: content creation, curriculum design, reviews, workshops, webinars, microlessons and assessment.
-- [Theories and Frameworks](https://YOUR-DOMAIN-HERE.com/theories-and-frameworks.html): How I connect the learning need, purposeful design, the learner, the tools and the proof of results.
-- [Experience](https://YOUR-DOMAIN-HERE.com/experience.html): Work experience of Sutapa Das: instructional designer and trainer at KCITE Hyderabad, freelance trainer and school educator.
-- [Education](https://YOUR-DOMAIN-HERE.com/education.html): B.A., B.Ed. and M.A. degrees in education and teaching.
-- [Get in Touch](https://YOUR-DOMAIN-HERE.com/contact.html): Tell me what you are working on. Contact Sutapa Das about learning design, training or EdTech roles.
+- [Home](https://sutapadas.in/): Instructional designer, e-learning developer and trainer in Hyderabad. Courses, webinars, screencasts and AI-assisted microlessons for teachers and workplace learners.
+- [About](https://sutapadas.in/about.html): Meet Sutapa Das, a learning designer and trainer in Hyderabad who builds learner-centred courses, webinars and AI-assisted microlessons.
+- [Formats](https://sutapadas.in/formats.html): Four learning formats I design and deliver: certification courses, live webinars, Screencast Studio video lessons and AI-based microlessons.
+- [Handouts](https://sutapadas.in/handouts.html): After every webinar I build an interactive web handout so attendees can revisit it and absentees can catch up.
+- [Articulate 360 course sample](https://sutapadas.in/articulate-sample.html): Self-paced course "Responsible AI Use in the Workplace" built in Articulate 360, with a video walkthrough and design choices.
+- [Services](https://sutapadas.in/services.html): Ten instructional design and training services: content creation, curriculum design, reviews, workshops, webinars, microlessons and assessment.
+- [Theories and Frameworks](https://sutapadas.in/theories-and-frameworks.html): How I connect the learning need, purposeful design, the learner, the tools and the proof of results.
+- [Experience](https://sutapadas.in/experience.html): Work experience of Sutapa Das: instructional designer and trainer at KCITE Hyderabad, freelance trainer and school educator.
+- [Education](https://sutapadas.in/education.html): B.A., B.Ed. and M.A. degrees in education and teaching.
+- [Get in Touch](https://sutapadas.in/contact.html): Tell me what you are working on. Contact Sutapa Das about learning design, training or EdTech roles.
 
 ## Optional
-- [Full site text in one file](https://YOUR-DOMAIN-HERE.com/llms-full.txt): all page content in plain text for AI assistants.
-- [Sitemap](https://YOUR-DOMAIN-HERE.com/sitemap.xml)
+- [Full site text in one file](https://sutapadas.in/llms-full.txt): all page content in plain text for AI assistants.
+- [Sitemap](https://sutapadas.in/sitemap.xml)
 
 ## Services
 - Educational content creation: Learning content, slide decks, worksheets and explainers written around clear learning objectives. I use AI to speed up drafting, then check every line for accuracy, tone and level. Best for: EdTech companies, corporate L&D or talent development teams and educational institutions that need dependable content on a deadline. Learners: Professionals at every level.
@@ -46,5 +46,5 @@ Articulate 360, Adobe Captivate, Camtasia, Cap, Canva, Prezi, Napkin AI, Padlet,
 - M.A., Indira Gandhi National Open University (2020 to 2022)
 
 ## Contact
-- Contact form: https://YOUR-DOMAIN-HERE.com/contact.html
+- Contact form: https://sutapadas.in/contact.html
 - LinkedIn: https://www.linkedin.com/in/sutapa-das93/

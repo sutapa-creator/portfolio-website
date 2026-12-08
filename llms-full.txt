@@ -5,7 +5,7 @@ Instructional designer, e-learning developer, learning designer and trainer in H
 ---
 
 # Home
-URL: https://YOUR-DOMAIN-HERE.com/
+URL: https://sutapadas.in/
 
 
 ## Learning that teaches , even when I'm not in the room.
@@ -20,7 +20,7 @@ Learning Designer specializing in AI-assisted instruction, bridging applied prac
 ---
 
 # About
-URL: https://YOUR-DOMAIN-HERE.com/about.html
+URL: https://sutapadas.in/about.html
 
 
 ## Hi, I'm Sutapa.
@@ -45,7 +45,7 @@ AI-based modules, microlessons and video design, with cloned-voice narration
 ---
 
 # Formats
-URL: https://YOUR-DOMAIN-HERE.com/formats.html
+URL: https://sutapadas.in/formats.html
 
 
 ## Four learning formats, one design process.
@@ -98,7 +98,7 @@ I script speaker notes with AI, review the output critically, narrate with a clo
 ---
 
 # Handouts
-URL: https://YOUR-DOMAIN-HERE.com/handouts.html
+URL: https://sutapadas.in/handouts.html
 
 
 ## After every webinar, a handout learners can actually use.
@@ -116,7 +116,7 @@ An interactive page built from one of my webinar sessions.
 ---
 
 # Services
-URL: https://YOUR-DOMAIN-HERE.com/services.html
+URL: https://sutapadas.in/services.html
 
 
 ## How I can help the learners.
@@ -199,7 +199,7 @@ I create tailored content shaped around your audience, your goals and the tools 
 ---
 
 # Theories and Frameworks
-URL: https://YOUR-DOMAIN-HERE.com/theories-and-frameworks.html
+URL: https://sutapadas.in/theories-and-frameworks.html
 
 
 ## Connect the need, the design, the learner, the tools and the proof.
@@ -223,7 +223,7 @@ URL: https://YOUR-DOMAIN-HERE.com/theories-and-frameworks.html
 ---
 
 # Experience
-URL: https://YOUR-DOMAIN-HERE.com/experience.html
+URL: https://sutapadas.in/experience.html
 
 
 ## From classrooms to course design.
@@ -250,7 +250,7 @@ URL: https://YOUR-DOMAIN-HERE.com/experience.html
 ---
 
 # Education
-URL: https://YOUR-DOMAIN-HERE.com/education.html
+URL: https://sutapadas.in/education.html
 
 
 ## The qualifications behind the work.
@@ -262,7 +262,7 @@ Degrees in education and teaching.
 ---
 
 # Get in Touch
-URL: https://YOUR-DOMAIN-HERE.com/contact.html
+URL: https://sutapadas.in/contact.html
 
 
 ## Let's design something learners finish.
