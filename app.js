@@ -16,10 +16,18 @@ function setMotion(off){
 }
 var rot=$('rot'),rotw=$('rotw');
 var words=["teaches","guides","inspires","coaches","empowers","remains"],wi=0;
-function fit(){if(rot&&rotw)rot.style.width=rotw.getBoundingClientRect().width+'px';}
+function fit(){
+  if(!rot||!rotw)return;
+  var m=rotw.cloneNode(true);m.removeAttribute('id');m.className='g';m.style.cssText='position:absolute;visibility:hidden;left:-9999px';
+  rot.appendChild(m);var w=0;
+  words.forEach(function(t){m.textContent=t;w=Math.max(w,m.getBoundingClientRect().width);});
+  rot.removeChild(m);
+  var cm=rot.querySelector('.cm');
+  rot.style.width=Math.ceil(w+(cm?cm.getBoundingClientRect().width:0)+2)+'px';
+}
 function nextWord(){
   rotw.className='g out';
-  setTimeout(function(){wi=(wi+1)%words.length;rotw.textContent=words[wi];fit();rotw.className='g in';},350);
+  setTimeout(function(){wi=(wi+1)%words.length;rotw.textContent=words[wi];rotw.className='g in';},350);
 }
 function motionOff(){return document.documentElement.getAttribute('data-motion')==='off';}
 function maybeStartRot(){
@@ -244,9 +252,28 @@ if(SPA){
   if(m)setTimeout(function(){applyHit(CUR,+m[1]);},350);
 }
 
+/* ---------- services: equal-size boxes, aligned dividers ---------- */
+(function(){
+  var g=document.querySelector('.sgrid');if(!g)return;
+  function eq(){
+    ['--svc-h3','--svc-p','--svc-aud'].forEach(function(v){g.style.removeProperty(v);});
+    var cards=g.querySelectorAll('.svc:not(.feat)'),a=0,b=0,d=0;
+    cards.forEach(function(el){
+      var h=el.querySelector('h3'),p=el.querySelector(':scope>p'),u=el.querySelector('.aud');
+      if(h)a=Math.max(a,h.getBoundingClientRect().height);
+      if(p)b=Math.max(b,p.getBoundingClientRect().height);
+      if(u)d=Math.max(d,u.getBoundingClientRect().height);
+    });
+    g.style.setProperty('--svc-h3',Math.ceil(a)+'px');g.style.setProperty('--svc-p',Math.ceil(b)+'px');g.style.setProperty('--svc-aud',Math.ceil(d)+'px');
+  }
+  var t;function later(){clearTimeout(t);t=setTimeout(eq,80);}
+  eq();window.addEventListener('resize',later);window.addEventListener('load',eq);
+  if(document.fonts&&document.fonts.ready)document.fonts.ready.then(eq);
+})();
+
 /* ---------- theme ---------- */
 $('theme').addEventListener('click',function(){
-  var r=document.documentElement,dark=r.getAttribute('data-theme')==='dark'||(!r.getAttribute('data-theme')&&matchMedia('(prefers-color-scheme: dark)').matches);
+  var r=document.documentElement,dark=r.getAttribute('data-theme')==='dark';
   r.setAttribute('data-theme',dark?'light':'dark');
 });
 })();

@@ -37,7 +37,7 @@ teaching experience that shapes how I design for teachers and teams
 ### Multi-Format Design
 
 ### Frameworks I Design
-course frameworks built from scratch around each training need, grounded in ADDIE, SAM, Action Mapping, Kirkpatrick, Phillips ROI and the Success Case Method
+course frameworks built from scratch around each training need, grounded in ADDIE and SAM, with impact measured through Kirkpatrick and the Success Case Method
 
 ### AI Fluent
 AI-based modules, microlessons and video design, with cloned-voice narration
@@ -68,21 +68,21 @@ I begin with a training needs analysis (TNA / TNI), design the full certificatio
 ## Tools
 
 ## What I do
-Every week I run a 60-minute live session planned around clear learning objectives. I structure it with Gagné's Nine Events, keep adult learners involved with polls and interaction, and gather feedback afterwards to improve the next one.
+I run interactive virtual sessions planned around clear learning objectives and structured with Gagné's Nine Events. Polls, discussion and shared boards keep adult learners involved, and the feedback I gather afterwards helps me improve every session.
 
 ## Theories and frameworks
 
 ## Tools
 
 ## What I do
-In my Screencast Studio, I turn a lesson into a narrated screen recording: slides or software on screen, my webcam in the corner and my voice guiding every step. I use Action Mapping to focus each lesson on what learners need to do, then add virtual activities and knowledge checks so they can practise and learn self-paced, in their own time.
+In my Screencast Studio, I turn a lesson into a narrated screen recording: slides or software on screen, my webcam in the corner and my voice guiding every step. I focus each lesson on what learners need to do, then add virtual activities and knowledge checks so they can practise and learn self-paced, in their own time.
 
 ## Theories and frameworks
 
 ## Tools
 
 ## What I do
-I script speaker notes with AI, review the output critically, narrate with a cloned version of my own voice, then sync everything with the slides and record the finished lesson. Each lesson is built around one outcome, using Microlearning and Action Mapping.
+I script speaker notes with AI, review the output critically, narrate with a cloned version of my own voice, then sync everything with the slides and record the finished lesson. Each lesson is built around one outcome, using Microlearning.
 
 ## Theories and frameworks
 
@@ -93,7 +93,7 @@ I script speaker notes with AI, review the output critically, narrate with a clo
 - Review and correct the output
 - Generate narration in my cloned voice
 - Sync narration with the slide deck
-- Screen-record in Cap or Camtasia
+- Record the finished lesson
 
 ---
 
@@ -119,7 +119,7 @@ An interactive page built from one of my webinar sessions.
 URL: https://YOUR-DOMAIN-HERE.com/services.html
 
 
-## How I can help your learners.
+## How I can help the learners.
 Ten ways to work together. Each one shows who it suits and who it is meant to teach.
 
 ## Educational content creation
@@ -180,7 +180,7 @@ Learners
 Professionals who want to revisit a session and those who missed it.
 
 ## Assessment and feedback design
-Quizzes, rubrics, Google Forms checks and feedback loops, with evaluation planned using Kirkpatrick's four levels, the Phillips ROI Model and the Success Case Method so you can see what changed.
+Quizzes, rubrics, Google Forms checks and feedback loops, with evaluation planned using Kirkpatrick's four levels and the Success Case Method so you can see what changed.
 Best for
 EdTech companies, corporate L&D or talent development teams and educational institutions, including certification programmes, that need fair, useful assessment.
 Learners
@@ -230,7 +230,7 @@ URL: https://YOUR-DOMAIN-HERE.com/experience.html
 
 ## Instructional Designer & Trainer
 - Design and develop teacher-training courses using ADDIE, Bloom's Taxonomy and Gagné's Nine Events, in collaboration with subject matter experts.
-- Build blended and self-paced content, from storyboard to published module, and deliver live training and weekly webinars.
+- Build blended and self-paced content, from storyboard to published module, and deliver live training and webinars.
 - Produce AI-based microlessons with AI-assisted scripting and voice-cloned narration, and create interactive handouts after webinars.
 - Evaluate training with Kirkpatrick's 4 Levels and improve courses using learner data.
 - Built course frameworks from scratch for different training needs (AI in education, AI in teaching, AI in school leadership and teachers' communication skills), each with four to six course modules and based on established instructional design models.
@@ -254,11 +254,10 @@ URL: https://YOUR-DOMAIN-HERE.com/education.html
 
 
 ## The qualifications behind the work.
-Degrees and certifications in education, teaching and training.
+Degrees in education and teaching.
+- Undergraduate degree B.A. Siliguri College (University of North Bengal) 2011 – 2014
+- Professional degree B.Ed. Baba Saheb Ambedkar Education University 2018 – 2020
 - Postgraduate degree M.A. Indira Gandhi National Open University 2020 – 2022
-- Professional degree B.Ed. West Bengal University of Teachers' Training, Education Planning & Administration 2018 – 2020
-- Undergraduate degree B.A. University of North Bengal 2011 – 2014
-- Certification TEFL / TESOL Diploma, 150 hours. American College of Teachers and Trainers 2025
 
 ---
 

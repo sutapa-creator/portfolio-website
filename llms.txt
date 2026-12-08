@@ -2,17 +2,18 @@
 
 > Instructional designer, e-learning developer, learning designer and trainer based in Hyderabad, India. Specialises in AI-assisted instruction: courses, live webinars, narrated screencasts and AI-generated microlessons for teachers and workplace learners. Open to learning design and EdTech roles, and available for freelance projects.
 
-Sutapa worked as an educator in K-12 schools before moving into teacher-training and instructional design at KCITE, Hyderabad (2025 to present). She works with ADDIE, Bloom's Taxonomy, Gagne's Nine Events, Action Mapping, Kirkpatrick's four levels, the Phillips ROI Model, the Success Case Method (Brinkerhoff), andragogy and training needs analysis. Languages: English, Hindi, Bengali.
+Sutapa worked as an educator in K-12 schools before moving into teacher-training and instructional design at KCITE, Hyderabad (2025 to present). She works with ADDIE, Bloom's Taxonomy, Gagne's Nine Events, Kirkpatrick's four levels, the Success Case Method (Brinkerhoff), andragogy and training needs analysis. She also knows Action Mapping and the Phillips ROI Model. Languages: English, Hindi, Bengali.
 
 ## Pages
 - [Home](https://YOUR-DOMAIN-HERE.com/): Instructional designer, e-learning developer and trainer in Hyderabad. Courses, webinars, screencasts and AI-assisted microlessons for teachers and workplace learners.
 - [About](https://YOUR-DOMAIN-HERE.com/about.html): Meet Sutapa Das, a learning designer and trainer in Hyderabad who builds learner-centred courses, webinars and AI-assisted microlessons.
-- [Formats](https://YOUR-DOMAIN-HERE.com/formats.html): Four learning formats I design and deliver: certification courses, weekly live webinars, Screencast Studio video lessons and AI-based microlessons.
+- [Formats](https://YOUR-DOMAIN-HERE.com/formats.html): Four learning formats I design and deliver: certification courses, live webinars, Screencast Studio video lessons and AI-based microlessons.
 - [Handouts](https://YOUR-DOMAIN-HERE.com/handouts.html): After every webinar I build an interactive web handout so attendees can revisit it and absentees can catch up.
+- [Articulate 360 course sample](https://YOUR-DOMAIN-HERE.com/articulate-sample.html): Self-paced course "Responsible AI Use in the Workplace" built in Articulate 360, with a video walkthrough and design choices.
 - [Services](https://YOUR-DOMAIN-HERE.com/services.html): Ten instructional design and training services: content creation, curriculum design, reviews, workshops, webinars, microlessons and assessment.
 - [Theories and Frameworks](https://YOUR-DOMAIN-HERE.com/theories-and-frameworks.html): How I connect the learning need, purposeful design, the learner, the tools and the proof of results.
 - [Experience](https://YOUR-DOMAIN-HERE.com/experience.html): Work experience of Sutapa Das: instructional designer and trainer at KCITE Hyderabad, freelance trainer and school educator.
-- [Education](https://YOUR-DOMAIN-HERE.com/education.html): M.A., B.Ed., B.A. and a 150-hour TEFL/TESOL diploma.
+- [Education](https://YOUR-DOMAIN-HERE.com/education.html): B.A., B.Ed. and M.A. degrees in education and teaching.
 - [Get in Touch](https://YOUR-DOMAIN-HERE.com/contact.html): Tell me what you are working on. Contact Sutapa Das about learning design, training or EdTech roles.
 
 ## Optional
@@ -28,7 +29,7 @@ Sutapa worked as an educator in K-12 schools before moving into teacher-training
 - Screencast Studio video lessons: Narrated screen recordings with webcam and voice, plus knowledge checks, for software walkthroughs, how-to training and self-paced lessons. Best for: EdTech companies, corporate L&D or talent development teams and educational institutions that need repeatable training videos without a film crew. Learners: Professionals and leaders, including new hires, who need to watch, pause and practise.
 - AI-assisted microlessons: Short, single-outcome lessons scripted with AI, reviewed by me and narrated with AI voice tools, ready to publish in a few minutes of learner time. Best for: EdTech companies, corporate L&D or talent development teams and educational institutions that want more content, faster, without losing quality. Learners: Busy professionals who learn in short bursts.
 - Interactive handouts and web tools: After a session, I turn the topic into an interactive web page that learners can click through, so the learning continues after the call ends. Best for: Trainers, webinar hosts, corporate L&D or talent development teams, EdTech companies and educational institutions who want their sessions to keep working. Learners: Professionals who want to revisit a session and those who missed it.
-- Assessment and feedback design: Quizzes, rubrics, Google Forms checks and feedback loops, with evaluation planned using Kirkpatrick's four levels, the Phillips ROI Model and the Success Case Method so you can see what changed. Best for: EdTech companies, corporate L&D or talent development teams and educational institutions, including certification programmes, that need fair, useful assessment. Learners: Professionals and certification candidates who need to know how they are doing.
+- Assessment and feedback design: Quizzes, rubrics, Google Forms checks and feedback loops, with evaluation planned using Kirkpatrick's four levels and the Success Case Method so you can see what changed. Best for: EdTech companies, corporate L&D or talent development teams and educational institutions, including certification programmes, that need fair, useful assessment. Learners: Professionals and certification candidates who need to know how they are doing.
 - Training needs analysis: Surveys, interviews and gap analysis that turn a vague problem into clear learning objectives, before any content is built. Best for: Corporate L&D or talent development teams, HR teams, EdTech companies and educational institutions planning staff development. Learners: Professionals and leaders whose skill gaps the analysis uncovers.
 
 ## Tools
@@ -40,10 +41,9 @@ Articulate 360, Adobe Captivate, Camtasia, Cap, Canva, Prezi, Napkin AI, Padlet,
 - Educator, K-12 schools (2017 to 2025)
 
 ## Education
+- B.A., Siliguri College (University of North Bengal) (2011 to 2014)
+- B.Ed., Baba Saheb Ambedkar Education University (2018 to 2020)
 - M.A., Indira Gandhi National Open University (2020 to 2022)
-- B.Ed., West Bengal University of Teachers' Training, Education Planning and Administration (2018 to 2020)
-- B.A., University of North Bengal (2011 to 2014)
-- Diploma in TEFL/TESOL, 150 hours, American College of Teachers and Trainers (2025)
 
 ## Contact
 - Contact form: https://YOUR-DOMAIN-HERE.com/contact.html
