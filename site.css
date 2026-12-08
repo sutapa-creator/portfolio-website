@@ -438,3 +438,5 @@ main:focus{outline:none}
 .fact{padding:22px 22px;gap:10px}
 
 .fact .fdesc{gap:10px}.fact .fdesc li{white-space:normal}
+.svc.feat .svctext{justify-content:center;height:auto;gap:16px}
+.svc.feat .svctext .aud{margin:12px 0 0}
