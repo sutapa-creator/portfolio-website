@@ -440,3 +440,10 @@ main:focus{outline:none}
 .fact .fdesc{gap:10px}.fact .fdesc li{white-space:normal}
 .svc.feat .svctext{justify-content:center;height:auto;gap:16px}
 .svc.feat .svctext .aud{margin:12px 0 0}
+.svcpic{position:relative;overflow:hidden;border-radius:26px;margin:0;min-height:360px;background:#fff;border:1px solid var(--line)}
+.svcpic img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 12%}
+@media(max-width:700px){.svcpic{min-height:0;aspect-ratio:3/4}}
+.svccover{margin:36px 0 0;border-radius:26px;overflow:hidden;aspect-ratio:2.4/1;background:#8a8478;position:relative}
+.svccover img{width:100%;height:100%;object-fit:cover;object-position:center 22%;display:block}
+.svccover+.sgrid{margin-top:16px}
+@media(max-width:700px){.svccover{aspect-ratio:4/3}.sgrid{grid-template-columns:1fr}}
