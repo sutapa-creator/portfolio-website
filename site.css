@@ -447,3 +447,9 @@ main:focus{outline:none}
 .svccover img{width:100%;height:100%;object-fit:cover;object-position:center 22%;display:block}
 .svccover+.sgrid{margin-top:16px}
 @media(max-width:700px){.svccover{aspect-ratio:4/3}.sgrid{grid-template-columns:1fr}}
+.svchero{display:grid;grid-template-columns:1fr 1.15fr;gap:40px;align-items:center}
+.svchero .svchead .lede{margin-top:16px}
+.svchero .svccover{margin:0;aspect-ratio:3/2;border-radius:26px}
+.svchero .svccover img{object-position:center}
+.svchero+.sgrid{margin-top:40px}
+@media(max-width:860px){.svchero{grid-template-columns:1fr;gap:24px}}
