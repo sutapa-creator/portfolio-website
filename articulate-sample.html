@@ -35,6 +35,11 @@
 .as-facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin-top:28px}
 .as-facts .as-card h3{font-size:.78rem;letter-spacing:.1em;text-transform:uppercase;color:var(--violet-t);margin-bottom:8px}
 .as-facts .as-card p,.as-facts .as-card li{font-size:.95rem;color:var(--ink)}.as-facts ul{padding-left:18px;display:grid;gap:6px}
+.as-music{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;margin-top:12px}
+.as-music button{all:unset;box-sizing:border-box;cursor:pointer;font-weight:700;font-size:.92rem;padding:10px 16px;border-radius:999px;border:1.5px solid var(--violet);color:var(--violet-t);min-height:24px}
+.as-music button[aria-pressed="true"]{background:var(--violet);color:#fff}
+.as-music button:focus-visible{outline:3px solid var(--violet);outline-offset:2px}
+.as-mnote{font-size:.85rem;color:var(--muted)}
 @media(max-width:900px){.as-grid{grid-template-columns:1fr}}
 </style>
 </head>
@@ -57,13 +62,15 @@
 <nav id="dlinks" aria-label="Mobile"><a href="about.html" data-slug="about">About</a><a href="formats.html" data-slug="formats">Formats</a><a href="handouts.html" data-slug="handouts" class="on" aria-current="page">Handouts</a><a href="services.html" data-slug="services">Services</a><a href="theories-and-frameworks.html" data-slug="theories-and-frameworks">Theories and Frameworks</a><a href="experience.html" data-slug="experience">Experience</a><a href="education.html" data-slug="education">Education</a><a href="contact.html" data-slug="contact">Get in Touch</a></nav></aside>
 <main id="main" tabindex="-1">
 <section class="as-wrap" aria-labelledby="as-t"><div class="wrap">
-<a class="as-back" href="handouts.html">&larr; Back to handouts</a><br>
+<a class="as-back" href="handouts.html">&larr; Back to all handouts</a><br>
 <span class="eyebrow">Self-paced course sample</span>
 <h1 class="title" id="as-t">Responsible AI Use in the Workplace</h1>
 <p class="lede">A short self-paced course I designed and built in Articulate 360 (Rise) as a self-directed sample. Watch the walkthrough to see how the lesson reads, what the learner does, and how it adapts to tablet and mobile.</p>
 <div class="as-grid">
 <div>
 <div class="as-video"><video id="asv" controls preload="metadata" poster="articulate-poster.jpg" playsinline><source src="articulate-walkthrough.mp4" type="video/mp4">Your browser cannot play this video.</video></div>
+<div class="as-music"><button type="button" id="asmusic" aria-pressed="true"><span class="mi" aria-hidden="true">&#9835;</span> <span id="asmt">Background music: On</span></button><span class="as-mnote" id="asmn">Soft music begins when you first tap or click on this page. It lowers while the narrator speaks.</span></div>
+<audio id="asm" src="articulate-bg-music.mp3" loop preload="auto"></audio>
 <p class="as-note">Screen recording of the course in Rise 360 preview (about 2 min 20 s). Built in a free trial of Articulate 360, so the &ldquo;Powered by Articulate&rdquo; mark appears in the course. The presenter video and narration in the course were created with Articulate 360&rsquo;s built-in AI tools.</p>
 </div>
 <div class="as-card"><h2>Jump to a part</h2>
@@ -88,6 +95,19 @@
 <script>(function(){var v=document.getElementById('asv'),l=document.getElementById('asch');if(!v||!l)return;l.addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;v.currentTime=+b.dataset.t;v.play&&v.play().catch(function(){});v.scrollIntoView({behavior:'smooth',block:'center'})})})();</script>
 </main>
 <footer><div class="wrap"><ul class="flinks"><li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li><li><a href="formats.html">Formats</a></li><li><a href="handouts.html">Handouts</a></li><li><a href="services.html">Services</a></li><li><a href="theories-and-frameworks.html">Theories and Frameworks</a></li><li><a href="experience.html">Experience</a></li><li><a href="education.html">Education</a></li><li><a href="contact.html">Get in Touch</a></li></ul>Sutapa Das &middot; Learning Designer &amp; Trainer<br><button id="theme" aria-label="Switch between light and dark theme">Light / Dark</button></div></footer>
+<script>(function(){var v=document.getElementById('asv'),m=document.getElementById('asm'),b=document.getElementById('asmusic'),t=document.getElementById('asmt'),n=document.getElementById('asmn');if(!v||!m||!b)return;
+var SEG=[[63.4,90.1]],FULL=0.55,LOW=0.07,on=true,started=false,ctx=null,gain=null;
+function talking(){if(v.paused||v.ended)return false;var c=v.currentTime;for(var i=0;i<SEG.length;i++){if(c>=SEG[i][0]-0.2&&c<=SEG[i][1]+0.1)return true}return false}
+function setLevel(x,tc){b.dataset.level=x<FULL?'low':'full';if(gain){gain.gain.setTargetAtTime(x,ctx.currentTime,tc)}else{m.volume=x}}
+function tick(){if(!started||!on)return;setLevel(talking()?LOW:FULL,talking()?0.3:0.22)}
+function start(){if(started||!on)return;started=true;try{var AC=window.AudioContext||window.webkitAudioContext;ctx=new AC();gain=ctx.createGain();gain.gain.value=FULL;ctx.createMediaElementSource(m).connect(gain);gain.connect(ctx.destination);if(ctx.state==='suspended')ctx.resume()}catch(e){gain=null;m.volume=FULL}
+var pr=m.play();if(pr&&pr.catch)pr.catch(function(){started=false});n.textContent='Music is playing. It lowers while the narrator speaks.'}
+['pointerdown','keydown','touchstart'].forEach(function(e){document.addEventListener(e,function h(ev){if(ev.target&&ev.target.closest&&ev.target.closest('#asmusic'))return;start()},{once:false,passive:true})});
+b.addEventListener('click',function(){on=!on;b.setAttribute('aria-pressed',on);t.textContent='Background music: '+(on?'On':'Off');if(on){if(!started)start();else{if(ctx&&ctx.state==='suspended')ctx.resume();m.play().catch(function(){})}}else{m.pause();n.textContent='Music is off.'}});
+setInterval(tick,150);
+['play','pause','seeked','seeking','ended','timeupdate'].forEach(function(e){v.addEventListener(e,tick)});
+document.addEventListener('visibilitychange',function(){if(document.hidden)m.pause();else if(started&&on)m.play().catch(function(){})});
+})();</script>
 <script>window.SITE={mode:"mpa",page:"handouts",email:"",pages:[{"slug": "home", "label": "Home", "title": "Sutapa Das | Instructional Designer and E-Learning Developer in Hyderabad"}, {"slug": "about", "label": "About", "title": "About Sutapa Das | Learning Designer and Trainer, Hyderabad"}, {"slug": "formats", "label": "Formats", "title": "Learning Formats | Courses, Webinars, Screencasts, Microlessons"}, {"slug": "handouts", "label": "Handouts", "title": "Responsible AI Use in the Workplace | Self-paced course sample | Sutapa Das"}, {"slug": "services", "label": "Services", "title": "Instructional Design Services in Hyderabad | Sutapa Das"}, {"slug": "theories-and-frameworks", "label": "Theories and Frameworks", "title": "My Theories and Frameworks | Sutapa Das"}, {"slug": "experience", "label": "Experience", "title": "Experience | Instructional Designer and Trainer | Sutapa Das"}, {"slug": "education", "label": "Education", "title": "Education | Sutapa Das"}, {"slug": "contact", "label": "Get in Touch", "title": "Contact Sutapa Das | Instructional Designer, Hyderabad"}]};</script>
 <script src="app.js"></script>
 </body>
