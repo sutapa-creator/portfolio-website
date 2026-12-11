@@ -34,7 +34,7 @@ Sutapa worked as an educator in K-12 schools before moving into teacher-training
 - Training needs analysis: Surveys, interviews and gap analysis that turn a vague problem into clear learning objectives, before any content is built. Best for: Corporate L&D or talent development teams, HR teams, EdTech companies and educational institutions planning staff development. Learners: Professionals and leaders whose skill gaps the analysis uncovers.
 
 ## Tools
-Articulate 360, Adobe Captivate, Camtasia, Cap, Canva, Prezi, Napkin AI, Padlet, Mentimeter, MindMeister, HeyGen, ElevenLabs, OpenVox, ChatGPT, Claude, Gemini, Zoom, Google Workspace.
+Articulate 360, Camtasia, Cap, Canva, Prezi, Napkin AI, Padlet, Mentimeter, MindMeister, HeyGen, ElevenLabs, OpenVox, ChatGPT, Claude, Gemini, Zoom, Google Workspace.
 
 ## Experience
 - Instructional Designer and Trainer, KCITE, Hyderabad (2025 to present)

@@ -275,4 +275,4 @@ Prefer your own app? Find me here.
 ---
 
 # Toolkit
-Articulate 360, Adobe Captivate, Camtasia, Cap, Canva, Prezi, Napkin AI, Padlet, Mentimeter, MindMeister, HeyGen, ElevenLabs, OpenVox, ChatGPT, Claude, Gemini, Hugging Face, GitHub, Zoom, Google Workspace.
+Articulate 360, Camtasia, Cap, Canva, Prezi, Napkin AI, Padlet, Mentimeter, MindMeister, HeyGen, ElevenLabs, OpenVox, ChatGPT, Claude, Gemini, GitHub, Zoom, Google Workspace.
