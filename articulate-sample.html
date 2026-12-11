@@ -69,7 +69,7 @@
 <div class="as-grid">
 <div>
 <div class="as-video"><video id="asv" controls preload="metadata" poster="articulate-poster.jpg" playsinline><source src="articulate-walkthrough.mp4" type="video/mp4">Your browser cannot play this video.</video></div>
-<div class="as-music"><button type="button" id="asmusic" aria-pressed="true"><span class="mi" aria-hidden="true">&#9835;</span> <span id="asmt">Background music: On</span></button><span class="as-mnote" id="asmn">Soft music begins when you first tap or click on this page. It lowers while the narrator speaks.</span></div>
+<div class="as-music"><button type="button" id="asmusic" aria-pressed="false"><span class="mi" aria-hidden="true">&#9835;</span> <span id="asmt">Play background music</span></button><span class="as-mnote" id="asmn">Soft music plays when you tap this button or anywhere on the page.</span></div>
 <audio id="asm" src="articulate-bg-music.mp3" loop preload="auto"></audio>
 <p class="as-note">Screen recording of the course in Rise 360 preview (about 2 min 20 s). Built in a free trial of Articulate 360, so the &ldquo;Powered by Articulate&rdquo; mark appears in the course. The presenter video and narration in the course were created with Articulate 360&rsquo;s built-in AI tools.</p>
 </div>
@@ -96,17 +96,23 @@
 </main>
 <footer><div class="wrap"><ul class="flinks"><li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li><li><a href="formats.html">Formats</a></li><li><a href="handouts.html">Handouts</a></li><li><a href="services.html">Services</a></li><li><a href="theories-and-frameworks.html">Theories and Frameworks</a></li><li><a href="experience.html">Experience</a></li><li><a href="education.html">Education</a></li><li><a href="contact.html">Get in Touch</a></li></ul>Sutapa Das &middot; Learning Designer &amp; Trainer<br><button id="theme" aria-label="Switch between light and dark theme">Light / Dark</button></div></footer>
 <script>(function(){var v=document.getElementById('asv'),m=document.getElementById('asm'),b=document.getElementById('asmusic'),t=document.getElementById('asmt'),n=document.getElementById('asmn');if(!v||!m||!b)return;
-var SEG=[[63.4,90.1]],FULL=0.55,LOW=0.07,on=true,started=false,ctx=null,gain=null;
+var SEG=[[63.4,90.1]],FULL=0.55,LOW=0.07,want=true,ctx=null,gain=null,graph=false;
 function talking(){if(v.paused||v.ended)return false;var c=v.currentTime;for(var i=0;i<SEG.length;i++){if(c>=SEG[i][0]-0.2&&c<=SEG[i][1]+0.1)return true}return false}
-function setLevel(x,tc){b.dataset.level=x<FULL?'low':'full';if(gain){gain.gain.setTargetAtTime(x,ctx.currentTime,tc)}else{m.volume=x}}
-function tick(){if(!started||!on)return;setLevel(talking()?LOW:FULL,talking()?0.3:0.22)}
-function start(){if(started||!on)return;started=true;try{var AC=window.AudioContext||window.webkitAudioContext;ctx=new AC();gain=ctx.createGain();gain.gain.value=FULL;ctx.createMediaElementSource(m).connect(gain);gain.connect(ctx.destination);if(ctx.state==='suspended')ctx.resume()}catch(e){gain=null;m.volume=FULL}
-var pr=m.play();if(pr&&pr.catch)pr.catch(function(){started=false});n.textContent='Music is playing. It lowers while the narrator speaks.'}
-['pointerdown','keydown','touchstart'].forEach(function(e){document.addEventListener(e,function h(ev){if(ev.target&&ev.target.closest&&ev.target.closest('#asmusic'))return;start()},{once:false,passive:true})});
-b.addEventListener('click',function(){on=!on;b.setAttribute('aria-pressed',on);t.textContent='Background music: '+(on?'On':'Off');if(on){if(!started)start();else{if(ctx&&ctx.state==='suspended')ctx.resume();m.play().catch(function(){})}}else{m.pause();n.textContent='Music is off.'}});
-setInterval(tick,150);
-['play','pause','seeked','seeking','ended','timeupdate'].forEach(function(e){v.addEventListener(e,tick)});
-document.addEventListener('visibilitychange',function(){if(document.hidden)m.pause();else if(started&&on)m.play().catch(function(){})});
+function level(){return talking()?LOW:FULL}
+function apply(tc){var x=level();b.dataset.level=x<FULL?'low':'full';if(gain){gain.gain.setTargetAtTime(x,ctx.currentTime,tc||0.25)}else{m.volume=x}}
+function ui(){var pl=!m.paused;b.setAttribute('aria-pressed',pl?'true':'false');t.textContent=pl?'Background music: On':(want?'Play background music':'Background music: Off');n.textContent=pl?'Music is playing. It lowers while the narrator speaks.':(want?'Soft music plays when you tap this button or anywhere on the page.':'Music is off.')}
+function graphUp(){if(graph)return;graph=true;try{var AC=window.AudioContext||window.webkitAudioContext;ctx=new AC();gain=ctx.createGain();gain.gain.value=level();ctx.createMediaElementSource(m).connect(gain);gain.connect(ctx.destination)}catch(e){ctx=null;gain=null;m.volume=level()}}
+function play(){if(!want)return;graphUp();if(ctx&&ctx.state==='suspended')ctx.resume();apply(0.05);var pr=m.play();if(pr&&pr.catch)pr.catch(function(){});}
+['pointerdown','mousedown','touchend','keydown','click'].forEach(function(e){document.addEventListener(e,function(ev){if(ev.target&&ev.target.closest&&ev.target.closest('#asmusic'))return;if(m.paused)play()},{passive:true,capture:true})});
+b.addEventListener('click',function(){if(m.paused){want=true;play()}else{want=false;m.pause()}ui()});
+['playing','pause'].forEach(function(e){m.addEventListener(e,ui)});
+setInterval(function(){if(!m.paused)apply(talking()?0.3:0.22)},150);
+['play','pause','seeked','seeking','ended','timeupdate'].forEach(function(e){v.addEventListener(e,function(){if(!m.paused)apply(talking()?0.3:0.22)})});
+document.addEventListener('visibilitychange',function(){if(document.hidden)m.pause();else if(want&&graph)m.play().catch(function(){})});
+b.textContent='';b.innerHTML='<span class="mi" aria-hidden="true">&#9835;</span> <span id="asmt"></span>';t=document.getElementById('asmt');
+ui();
+/* try to start straight away; browsers that allow it will play at once */
+play();
 })();</script>
 <script>window.SITE={mode:"mpa",page:"handouts",email:"",pages:[{"slug": "home", "label": "Home", "title": "Sutapa Das | Instructional Designer and E-Learning Developer in Hyderabad"}, {"slug": "about", "label": "About", "title": "About Sutapa Das | Learning Designer and Trainer, Hyderabad"}, {"slug": "formats", "label": "Formats", "title": "Learning Formats | Courses, Webinars, Screencasts, Microlessons"}, {"slug": "handouts", "label": "Handouts", "title": "Responsible AI Use in the Workplace | Self-paced course sample | Sutapa Das"}, {"slug": "services", "label": "Services", "title": "Instructional Design Services in Hyderabad | Sutapa Das"}, {"slug": "theories-and-frameworks", "label": "Theories and Frameworks", "title": "My Theories and Frameworks | Sutapa Das"}, {"slug": "experience", "label": "Experience", "title": "Experience | Instructional Designer and Trainer | Sutapa Das"}, {"slug": "education", "label": "Education", "title": "Education | Sutapa Das"}, {"slug": "contact", "label": "Get in Touch", "title": "Contact Sutapa Das | Instructional Designer, Hyderabad"}]};</script>
 <script src="app.js"></script>
