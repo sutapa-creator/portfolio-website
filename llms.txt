@@ -9,6 +9,7 @@ Sutapa worked as an educator in K-12 schools before moving into teacher-training
 - [About](https://sutapadas.in/about.html): Meet Sutapa Das, a learning designer and trainer in Hyderabad who builds learner-centred courses, webinars and AI-assisted microlessons.
 - [Formats](https://sutapadas.in/formats.html): Four learning formats I design and deliver: certification courses, live webinars, Screencast Studio video lessons and AI-based microlessons.
 - [Handouts](https://sutapadas.in/handouts.html): After every webinar I build an interactive web handout so attendees can revisit it and absentees can catch up.
+- [Handout 2: Difficult Conversations Guide](https://sutapadas.in/handout-2.html): An interactive practice tool and job aid for difficult conversations, with a step-by-step tour and a case study.
 - [Articulate 360 course sample](https://sutapadas.in/articulate-sample.html): Self-paced course "Responsible AI Use in the Workplace" built in Articulate 360, with a video walkthrough and design choices.
 - [Services](https://sutapadas.in/services.html): Ten instructional design and training services: content creation, curriculum design, reviews, workshops, webinars, microlessons and assessment.
 - [Theories and Frameworks](https://sutapadas.in/theories-and-frameworks.html): How I connect the learning need, purposeful design, the learner, the tools and the proof of results.

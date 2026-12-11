@@ -1,0 +1,609 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Difficult Conversations Guide</title>
+<meta name="claude:search" content="A scenario-based job aid and practice tool for people managers. The viewer picks one of 15 areas and then a common people-management situation such as missed deadlines, conflict between teammates, burnout or a confidentiality slip, then either practises the conversation through five branching choices or reads a ready plan built on the Situation, Behaviour, Impact (SBI) feedback model. Trust and clarity meters, a scorecard and a copyable conversation plan are included. A visible Reset button returns to the list. Flat, bright e-learning style, also called a difficult conversations guide or manager feedback simulator.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* Layout idea: a bright flat blue hero with two people talking, then a situation picker, a practice stage and a plan. No gradients. */
+:root{--bg:#FFFFFF;--surface:#F1F3F4;--card:#FFFFFF;--ink:#202124;--muted:#5F6368;--line:#80868B;--blue:#1967D2;--blue-soft:#E8F0FE;--hero:#1967D2;--on-hero:#FFFFFF;--yellow:#F9AB00;--green:#137333;--green-soft:#E6F4EA;--amber:#7A4F00;--amber-soft:#FEF7E0;--purple:#6A1B9A;--purple-soft:#F3E8FD;--teal:#0B6577;--teal-soft:#E0F5F8;--meter-off:#DADCE0;--f-display:'Bricolage Grotesque','Segoe UI',system-ui,sans-serif;--f-body:'DM Sans','Segoe UI',system-ui,sans-serif;color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0F1115;--surface:#1A1D23;--card:#1F232A;--ink:#F1F3F4;--muted:#B0B6BC;--line:#5F6368;--blue:#8AB4F8;--blue-soft:#1E2A44;--hero:#174EA6;--green:#81C995;--green-soft:#16301F;--amber:#FDD663;--amber-soft:#3A3010;--purple:#E1BEF6;--purple-soft:#2E1F42;--teal:#78D9EC;--teal-soft:#12333A;--meter-off:#3C4043;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0F1115;--surface:#1A1D23;--card:#1F232A;--ink:#F1F3F4;--muted:#B0B6BC;--line:#5F6368;--blue:#8AB4F8;--blue-soft:#1E2A44;--hero:#174EA6;--green:#81C995;--green-soft:#16301F;--amber:#FDD663;--amber-soft:#3A3010;--purple:#E1BEF6;--purple-soft:#2E1F42;--teal:#78D9EC;--teal-soft:#12333A;--meter-off:#3C4043;color-scheme:dark}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--f-body);font-size:1rem;line-height:1.6;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:var(--f-display);margin:0;line-height:1.1;letter-spacing:-.02em;text-wrap:balance}
+p{margin:0}
+button,input{font:inherit;color:inherit}
+.wrap{max-width:1100px;margin:0 auto;padding:0 16px}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px;border-radius:6px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.skip{position:absolute;left:8px;top:-60px;background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:8px;z-index:9}
+.skip:focus{top:8px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+@media (forced-colors:active){.seg i{border:1px solid CanvasText}.seg i.on{background:Highlight}}
+</style>
+</head>
+<body><style>.h2bar{display:flex;gap:12px;align-items:center;padding:10px 16px;background:#fff;border-bottom:1px solid #dadce0;font:700 15px/1.3 system-ui,sans-serif}.h2bar a{color:#1967D2;text-decoration:none}.framed .h2bar{display:none}</style><div class="h2bar"><a href="handout-2.html">&larr; Back to Handout 2</a><span>Handout 2: Difficult Conversations Guide</span></div><script>if(window.top!==window)document.documentElement.classList.add("framed")</script>
+<a class="skip" href="#main">Skip to the guide</a>
+
+<style>
+.hero{background:var(--hero);color:var(--on-hero)}
+.hero :focus-visible{outline-color:#fff}
+.top{display:flex;justify-content:space-between;align-items:center;gap:12px;padding-top:14px}
+.brand{font-weight:700;font-size:1.2rem;letter-spacing:.02em}
+.brand .sbi{color:#FDD663}
+.reset{min-height:44px;min-width:44px;padding:0 18px;border-radius:999px;border:2px solid #fff;background:transparent;color:#fff;font-weight:700;cursor:pointer;display:inline-flex;align-items:center;gap:8px}
+.reset:hover{background:#fff;color:#174EA6}
+.reset svg{width:18px;height:18px}
+.herogrid{display:grid;grid-template-columns:1.1fr .9fr;gap:24px;align-items:center;padding-top:20px;padding-bottom:36px}
+.eyebrow{font-size:.8rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase}
+.hero h1{font-size:clamp(1.9rem,6.6vw,3.3rem);font-weight:800;margin-top:10px;line-height:1.08}
+.hero h1 .l1,.hero h1 em{display:block}
+@media (min-width:560px){.hero h1 .l1,.hero h1 em{white-space:nowrap}}
+.hero.compact h1 .l1,.hero.compact h1 em{display:inline;white-space:normal}
+.hero h1 em{font-style:normal;color:#FDD663}
+.hero .lede{font-size:1rem;line-height:1.45;max-width:none;margin-top:12px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px;padding:0;list-style:none}
+.chips li{font-size:.85rem;font-weight:700;padding:6px 14px;border-radius:999px;background:#fff;color:#174EA6}
+.heroart svg{width:100%;height:auto;display:block}
+.hero.compact .herogrid{grid-template-columns:1fr;padding-top:4px;padding-bottom:14px}
+.hero.compact h1{font-size:clamp(1.4rem,3.6vw,1.9rem);margin-top:2px}
+.hero.compact .lede,.hero.compact .chips,.hero.compact .heroart,.hero.compact .eyebrow{display:none}
+@media (max-width:820px){.herogrid{grid-template-columns:1fr}.heroart{max-width:420px}}
+@media (min-width:821px){.herogrid{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px;align-items:stretch}.herogrid>div:first-child{display:flex;flex-direction:column;justify-content:center}.heroart{display:flex;align-items:center}.hero h1{font-size:clamp(1.9rem,4.1vw,3.1rem)}}
+</style>
+<header class="hero">
+<div class="wrap top"><span class="brand">Difficult Conversations Guide</span></div>
+<div class="wrap herogrid">
+<div>
+<p class="eyebrow">For anyone who leads a team &middot; Conversation craft</p>
+<h1><span class="l1">Choose the situation.</span> <em>Find better words.</em></h1>
+<p class="lede">Hard conversations go better when you know what you will say. Choose what you are facing, practise it, or take away a ready plan built on Situation, Behaviour and Impact.</p>
+<ul class="chips"><li>Practise the conversation</li><li>Leave with a ready plan</li><li>Use on phone, tablet or laptop</li></ul>
+</div>
+<div class="heroart" aria-hidden="true">
+<svg viewBox="0 0 620 400" focusable="false" aria-hidden="true">
+<rect x="0" y="0" width="620" height="400" rx="28" fill="#FFF4E5"/>
+<rect x="150" y="40" width="320" height="250" rx="140" fill="#FBE3C2"/>
+<circle cx="86" cy="86" r="30" fill="#EED4AE"/><rect x="85" y="64" width="3" height="24" rx="1.5" fill="#B08A57"/><rect x="85" y="85" width="18" height="3" rx="1.5" fill="#B08A57"/>
+<rect x="20" y="360" width="580" height="6" rx="3" fill="#EED4AE"/>
+<rect x="568" y="312" width="40" height="48" rx="6" fill="#EED4AE"/><path d="M588 312 C572 284 574 260 584 244 C596 262 600 288 588 312 Z" fill="#34A853"/><path d="M588 312 C604 290 612 272 604 256 C592 270 586 290 588 312 Z" fill="#137333"/>
+<g transform="translate(0,0)"><rect x="60" y="196" width="18" height="104" rx="9" fill="#7B61C9"/>
+<rect x="70" y="292" width="104" height="16" rx="8" fill="#7B61C9"/>
+<rect x="108" y="306" width="10" height="56" rx="4" fill="#4A3A8C"/>
+<rect x="96" y="278" width="118" height="26" rx="13" fill="#263B6E"/>
+<rect x="194" y="282" width="24" height="76" rx="11" fill="#263B6E"/>
+<path d="M190 352 H236 a8 8 0 0 1 8 8 V362 H190 Z" fill="#202124"/>
+<rect x="86" y="186" width="72" height="110" rx="32" fill="#F57C00"/>
+<rect x="124" y="160" width="20" height="30" rx="9" fill="#B97A4B"/>
+<circle cx="140" cy="140" r="34" fill="#B97A4B"/>
+<path d="M104 140 C98 100 130 92 150 98 C170 104 176 122 172 134 C164 122 152 118 140 120 C124 122 112 126 104 140 Z" fill="#2B1B12"/>
+<circle cx="158" cy="140" r="3.6" fill="#202124"/>
+<path d="M153 156 Q162 162 169 155" fill="none" stroke="#202124" stroke-width="3.4" stroke-linecap="round"/>
+<path d="M132 216 L214 246" fill="none" stroke="#F57C00" stroke-width="22" stroke-linecap="round"/>
+<circle cx="222" cy="248" r="11" fill="#B97A4B"/></g>
+<g transform="translate(620,0) scale(-1,1)"><rect x="60" y="196" width="18" height="104" rx="9" fill="#7B61C9"/>
+<rect x="70" y="292" width="104" height="16" rx="8" fill="#7B61C9"/>
+<rect x="108" y="306" width="10" height="56" rx="4" fill="#4A3A8C"/>
+<rect x="96" y="278" width="118" height="26" rx="13" fill="#263B6E"/>
+<rect x="194" y="282" width="24" height="76" rx="11" fill="#263B6E"/>
+<path d="M190 352 H236 a8 8 0 0 1 8 8 V362 H190 Z" fill="#202124"/>
+<rect x="86" y="186" width="72" height="110" rx="32" fill="#137333"/>
+<rect x="124" y="160" width="20" height="30" rx="9" fill="#8D5A3B"/>
+<circle cx="140" cy="140" r="34" fill="#8D5A3B"/>
+<path d="M104 140 C98 100 130 92 150 98 C170 104 176 122 172 134 C164 122 152 118 140 120 C124 122 112 126 104 140 Z" fill="#1F1A17"/>
+<circle cx="158" cy="140" r="3.6" fill="#202124"/>
+<path d="M153 156 Q162 162 169 155" fill="none" stroke="#202124" stroke-width="3.4" stroke-linecap="round"/>
+<path d="M132 216 L196 226 L226 192" fill="none" stroke="#137333" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="232" cy="184" r="11" fill="#8D5A3B"/></g>
+<rect x="200" y="258" width="220" height="14" rx="6" fill="#C98B5A"/><rect x="214" y="272" width="12" height="88" rx="4" fill="#8F5F3B"/><rect x="394" y="272" width="12" height="88" rx="4" fill="#8F5F3B"/>
+<polygon points="228,258 236,214 250,216 244,258" fill="#CFD8DC"/><rect x="226" y="254" width="42" height="6" rx="3" fill="#90A4AE"/>
+<rect x="352" y="238" width="44" height="20" rx="3" fill="#E8F0FE"/><rect x="358" y="244" width="26" height="3" fill="#90A4AE"/><rect x="358" y="250" width="18" height="3" fill="#90A4AE"/>
+<path d="M146 78 L136 104 L172 84 Z" fill="#fff"/>
+<rect x="104" y="22" width="178" height="64" rx="22" fill="#fff"/>
+<circle cx="146" cy="54" r="17" fill="#1967D2"/><circle cx="193" cy="54" r="17" fill="#137333"/><circle cx="240" cy="54" r="17" fill="#6A1B9A"/>
+<text x="146" y="60" text-anchor="middle" font-family="DM Sans,Segoe UI,sans-serif" font-weight="700" font-size="17" fill="#fff">S</text>
+<text x="193" y="60" text-anchor="middle" font-family="DM Sans,Segoe UI,sans-serif" font-weight="700" font-size="17" fill="#fff">B</text>
+<text x="240" y="60" text-anchor="middle" font-family="DM Sans,Segoe UI,sans-serif" font-weight="700" font-size="17" fill="#fff">I</text>
+<path d="M452 66 L462 92 L484 64 Z" fill="#FDD663"/>
+<rect x="352" y="14" width="130" height="54" rx="22" fill="#FDD663"/>
+<circle cx="392" cy="41" r="6" fill="#202124"/><circle cx="417" cy="41" r="6" fill="#202124"/><circle cx="442" cy="41" r="6" fill="#202124"/>
+</svg>
+</div>
+</div>
+</header>
+
+<style>
+.sec{padding:32px 0 0}
+.view h2{font-size:clamp(1.6rem,4.4vw,2.3rem);font-weight:800}
+.view h2:focus{outline:none}
+.sub{color:var(--muted);margin-top:8px;max-width:64ch}
+.how{list-style:none;margin:16px 0 0;padding:0;display:grid;grid-template-columns:1fr;gap:10px}
+@media (min-width:700px){.how{grid-template-columns:repeat(3,1fr)}}
+.how li{display:flex;gap:12px;align-items:flex-start;background:var(--blue-soft);border-radius:16px;padding:14px 16px}
+.how .n{flex:none;width:30px;height:30px;border-radius:50%;background:var(--blue);color:#fff;font-weight:800;display:flex;align-items:center;justify-content:center;font-size:.95rem}
+.how b{display:block;font-family:var(--f-display);font-size:1.02rem}
+.how span.t{display:block;font-size:.93rem;margin-top:2px}
+.howp{margin-top:10px;color:var(--muted);font-size:.93rem}
+.hint{margin-top:6px;color:var(--muted);font-size:.95rem}
+.tools{display:flex;flex-wrap:wrap;gap:12px;margin-top:18px;align-items:center}
+.filters{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;margin-top:18px}
+.f{min-height:60px;padding:8px 14px;border-radius:16px;border:2px solid var(--line);background:var(--bg);font-weight:700;cursor:pointer;text-align:left;line-height:1.2}
+.f:hover{border-color:var(--blue);background:var(--blue-soft)}
+@media (max-width:980px){.filters{grid-template-columns:repeat(3,1fr)}}
+@media (max-width:560px){.filters{grid-template-columns:repeat(2,1fr)}.f{font-size:.92rem}}
+.f[aria-pressed="true"]{background:var(--blue);border-color:var(--blue);color:#fff}
+:root[data-theme="dark"] .f[aria-pressed="true"]{color:#0F1115}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .f[aria-pressed="true"]{color:#0F1115}}
+.count{margin-top:6px;color:var(--muted);font-size:.92rem}
+.areah{font-family:var(--f-display);font-weight:800;font-size:clamp(1.3rem,3.6vw,1.7rem);margin-top:28px;letter-spacing:-.02em}
+.areah:focus{outline:none}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:14px 0 0;padding:0;list-style:none}
+.sc{display:flex;flex-direction:column;gap:6px;text-align:left;width:100%;height:100%;min-height:128px;padding:16px;border:2px solid var(--line);border-radius:20px;background:var(--card);cursor:pointer}
+.sc:hover{border-color:var(--blue);background:var(--blue-soft)}
+.sc b{font-family:var(--f-display);font-size:1.15rem;line-height:1.15}
+.sc span.d{color:var(--muted);font-size:.92rem}
+.cat{align-self:flex-start;font-size:.75rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;border-radius:999px;padding:2px 12px;background:var(--surface);color:var(--ink);border:1px solid var(--line)}
+.empty{margin-top:18px;padding:18px;border-radius:16px;background:var(--surface)}
+@media (max-width:900px){.grid{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:560px){.grid{grid-template-columns:1fr}.sc{min-height:0}}
+.note{margin-top:20px;font-size:.9rem;color:var(--muted);max-width:70ch}
+</style>
+<main id="main" tabindex="-1"><div class="wrap"><div id="app" class="view sec"></div>
+<p class="sr" id="live" role="status" aria-live="polite"></p></div></main>
+
+<style>
+.back{min-height:44px;padding:0 14px 0 8px;border:0;background:transparent;color:var(--blue);font-weight:700;cursor:pointer;display:inline-flex;align-items:center;gap:6px}
+.back:hover{text-decoration:underline}
+.brief{display:grid;grid-template-columns:5fr 7fr;gap:16px;margin-top:12px;align-items:start}
+.card{background:var(--card);border:2px solid var(--line);border-radius:28px;padding:24px}
+.cast{background:var(--hero);color:var(--on-hero);border-radius:28px;padding:20px;display:grid;gap:14px;overflow:hidden}
+.cast .art{display:grid;place-items:center;background:#174EA6;border-radius:20px;padding:12px 12px 0}
+:root[data-theme="dark"] .cast .art{background:#0F2E66}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .cast .art{background:#0F2E66}}
+.cast .art svg{width:min(100%,240px);height:auto;display:block}
+.cast .who{font-weight:700}
+.cast .who span{display:block;font-weight:500;font-size:.9rem}
+.mood{display:inline-block;font-size:.85rem;font-weight:700;background:#fff;color:#174EA6;border-radius:999px;padding:2px 12px;margin-top:6px}
+.bubble{background:#fff;color:#202124;border-radius:18px;padding:14px 16px;font-size:1.05rem}
+.bubble small{display:block;font-size:.78rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#5F6368;margin-bottom:2px}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:20px}
+.btn{min-height:52px;padding:0 26px;border-radius:999px;border:2px solid var(--blue);font-weight:700;font-size:1.02rem;cursor:pointer;background:transparent;color:var(--blue)}
+.btn.p{background:var(--blue);color:#fff}
+:root[data-theme="dark"] .btn.p{color:#0F1115}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .btn.p{color:#0F1115}}
+.btn:hover{filter:brightness(.94)}
+.nudge{margin-top:14px;padding:12px 16px;border-radius:14px;background:var(--blue-soft);color:var(--ink);font-size:.98rem}
+.nudge b{color:var(--blue)}
+.warn{margin-top:16px;padding:14px 16px;border-radius:16px;background:var(--amber-soft);color:var(--amber);font-weight:500;border-left:6px solid var(--amber)}
+.warn b{display:block}
+.warn p{color:var(--ink);margin-top:4px}
+.tagline{font-size:.8rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--blue)}
+.facts{margin:16px 0 0;padding:0;list-style:none;display:grid;gap:10px}
+.facts li{background:var(--surface);border-radius:14px;padding:12px 14px}
+.facts b{display:block;font-size:.8rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+@media (max-width:860px){.brief{grid-template-columns:1fr}}
+.hud{display:flex;flex-wrap:wrap;gap:14px 28px;align-items:center;justify-content:space-between;background:var(--surface);border-radius:20px;padding:14px 18px;margin-top:8px}
+.hud .where{font-weight:700}
+.hud .where small{display:block;color:var(--muted);font-weight:500;font-size:.85rem}
+.meters{display:flex;flex-wrap:wrap;gap:12px 24px}
+.meter{min-width:150px}
+.meter .lab{display:flex;justify-content:space-between;gap:12px;font-size:.85rem;font-weight:700}
+.seg{display:flex;gap:3px;margin-top:6px}
+.seg i{flex:1;height:10px;border-radius:3px;background:var(--meter-off)}
+.seg i.on{background:var(--blue)}
+.seg.trust i.on{background:var(--green)}
+:root[data-theme="dark"] .seg.trust i.on{background:#81C995}
+.helpbtn{min-height:44px;min-width:44px;padding:0 16px;border-radius:999px;border:2px solid var(--blue);background:transparent;color:var(--blue);font-weight:700;cursor:pointer}
+.help{margin-top:12px;background:var(--blue-soft);border-radius:16px;padding:14px 18px;font-size:.95rem}
+.help[hidden]{display:none}
+.help ul{margin:6px 0 0;padding-left:20px}
+.play{display:grid;grid-template-columns:5fr 7fr;gap:16px;margin-top:16px;align-items:start}
+.scene{animation:rise .35s ease-out}
+@keyframes rise{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+.narr{color:var(--muted)}
+.card h2{font-size:clamp(1.4rem,3.6vw,1.9rem);margin-top:8px}
+.choices{display:grid;gap:10px;margin-top:18px}
+.choice{display:flex;gap:14px;align-items:flex-start;text-align:left;width:100%;min-height:56px;padding:14px 16px;border:2px solid var(--line);border-radius:18px;background:var(--bg);cursor:pointer;font-size:1.02rem}
+.choice:hover{border-color:var(--blue);background:var(--blue-soft)}
+.choice .k{flex:none;display:grid;place-items:center;width:32px;height:32px;border-radius:50%;background:var(--blue);color:#fff;font-weight:700}
+:root[data-theme="dark"] .choice .k{color:#0F1115}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .choice .k{color:#0F1115}}
+.fb{border-radius:20px;padding:18px;margin-top:16px}
+.fb.best{background:var(--green-soft);color:var(--green)}
+.fb.ok{background:var(--amber-soft);color:var(--amber)}
+.fb.weak{background:var(--purple-soft);color:var(--purple)}
+.fb .rate{display:flex;align-items:center;gap:10px;font-family:var(--f-display);font-weight:800;font-size:1.2rem}
+.fb .rate i{flex:none;display:grid;place-items:center;width:30px;height:30px;border-radius:50%;background:currentColor;font-style:normal}
+.fb .rate i b{color:var(--bg);font-size:1rem;line-height:1}
+.fb .rate span:focus{outline:none}
+.fb p{color:var(--ink);margin-top:8px}
+.said{color:var(--ink);font-weight:700;margin-top:10px}
+.deltas{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.deltas span{background:var(--card);color:var(--ink);border:2px solid currentColor;border-radius:999px;padding:2px 12px;font-size:.88rem;font-weight:700}
+.next{margin-top:16px}
+@media (max-width:860px){.play{grid-template-columns:1fr}.cast{grid-template-columns:120px 1fr;align-items:center}.cast .art{padding:8px 8px 0}.cast .bubble{grid-column:1/-1}}
+@media (max-width:520px){.card{padding:18px;border-radius:22px}.cast{border-radius:22px}.meter{min-width:130px}}
+.endtop{background:var(--hero);color:var(--on-hero);border-radius:28px;padding:28px;margin-top:8px}
+.endtop h2{font-size:clamp(2rem,6vw,3.2rem);margin-top:6px}
+.endtop p{margin-top:10px;max-width:60ch;font-size:1.1rem}
+.endtop .eyebrow{color:#fff}
+.score{display:flex;flex-wrap:wrap;gap:12px;margin-top:18px}
+.score div{background:#fff;color:#202124;border-radius:16px;padding:10px 16px;font-weight:700}
+.score b{font-size:1.6rem;font-family:var(--f-display);color:#174EA6}
+.h3{font-family:var(--f-display);font-size:1.5rem;font-weight:800;margin-top:28px}
+.recap{list-style:none;margin:14px 0 0;padding:0;display:grid;gap:12px}
+.recap li{background:var(--surface);border-radius:18px;padding:16px}
+.recap .rt{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px;font-weight:700}
+.pill{font-size:.82rem;font-weight:700;border-radius:999px;padding:2px 12px}
+.pill.best{background:var(--green-soft);color:var(--green)}
+.pill.ok{background:var(--amber-soft);color:var(--amber)}
+.pill.weak{background:var(--purple-soft);color:var(--purple)}
+.recap q{display:block;margin-top:6px;quotes:none}
+.recap .better{margin-top:6px;color:var(--muted);font-size:.95rem}
+.plan{display:grid;gap:12px;margin:14px 0 0;padding:0;list-style:none}
+.plan li{background:var(--card);border:2px solid var(--line);border-radius:20px;padding:16px 18px}
+.plan .pn{display:flex;align-items:center;gap:10px;font-family:var(--f-display);font-weight:800;font-size:1.15rem}
+.plan .pn i{flex:none;display:grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--blue);color:#fff;font-style:normal;font-size:.95rem;font-family:var(--f-body)}
+:root[data-theme="dark"] .plan .pn i{color:#0F1115}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .plan .pn i{color:#0F1115}}
+.plan .say{margin-top:8px;font-size:1.05rem}
+.plan .say small,.plan .avoid small,.plan .tip small{display:block;font-size:.75rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.plan .avoid{margin-top:8px;color:var(--purple);font-size:.95rem}
+.plan .avoid span{color:var(--ink)}
+.plan .tip{margin-top:8px;color:var(--muted);font-size:.95rem}
+.model{background:var(--blue-soft);border-radius:20px;padding:20px;margin-top:16px}
+.model b{color:var(--blue)}
+.model blockquote{margin:10px 0 0;font-size:1.08rem}
+.model mark{background:none;color:inherit;border-bottom:3px solid var(--blue);font-weight:700}
+.bottombar{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;align-items:center;margin-top:32px;padding-top:20px;border-top:2px solid var(--line)}
+.reset2{min-height:48px;padding:0 20px;border-radius:999px;border:2px solid var(--blue);background:var(--blue);color:#fff;font-weight:700;cursor:pointer;display:inline-flex;align-items:center;gap:8px}
+:root[data-theme="dark"] .reset2{color:#0F1115}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .reset2{color:#0F1115}}
+.reset2 svg{width:18px;height:18px}
+.copied{color:var(--muted);font-size:.92rem;min-height:1.4em}.copied.ok{color:#137333;font-weight:700}
+footer{margin-top:40px;padding:24px 0 40px;border-top:2px solid var(--line);color:var(--muted);font-size:.9rem}
+footer b{color:var(--ink)}
+</style>
+<footer><div class="wrap"><p><b>Difficult Conversations Guide</b> - a practice tool and job aid designed by Sutapa Das, Instructional Designer and Trainer. All names and events are fictional examples. To unlock a plan sooner for situations you have already practised, this guide remembers them on this device for 7 days. It saves no personal details. Both the automatic expiry after 7 days and the Reset button clear this memory. It is suggested that you follow your own company's policy and involve HR for serious conduct matters. The Situation, Behaviour, Impact model comes from the Center for Creative Leadership.</p></div></footer>
+
+<script>
+(function(){
+var $=function(i){return document.getElementById(i)};
+var CATS={perf:'Performance and deadlines',beh:'Attitude and behaviour',team:'Teamwork',prof:'Professionalism',grow:'Engagement and growth',well:'Wellbeing and workload',change:'Change at work',conduct:'Ethics and conduct',cust:'Customers and other teams',onb:'Probation and new joiners',review:'Reviews and promotions',remote:'Remote and hybrid work',lead:'Leading and delegating',conflict:'When you are challenged',exit:'Resignations and exits'};
+var SER='This is a serious conduct matter. Speak to HR and follow your company policy before you hold this conversation. Use this plan only for the follow-up, and do not promise confidentiality you cannot keep.';
+/* name, role, category, title, blurb, intro, topic, openWeak, sb, sbWeak, sbVague, impact, reason, help, plan, serious */
+var S=[["Rohan", "Senior Analyst", "perf", "Missed deadlines", "A report keeps arriving late.", "Rohan's weekly report has reached you on Monday for three Fridays in a row.", "the last three weekly reports", "Rohan, we need to talk about your attitude towards deadlines.", "Your last three reports reached me on Monday afternoon, after the Friday 5 pm deadline.", "You are always late with your reports.", "I have noticed the reports have been coming in late recently.", "I sent the leadership summary without your numbers twice, and the team could not plan Monday.", "I was waiting for data from another team. I did not want to send numbers that were incomplete.", "If I could send a draft with a note on what is missing, and tell you by Thursday when data is delayed.", "Tell me by Thursday if data is delayed, send a draft by Friday 5 pm, and we check in on Friday."],
+["Meera", "Operations Executive", "perf", "Repeated errors in work", "The same kind of mistake keeps coming back.", "Meera's invoices have had wrong amounts four times this month.", "the invoice errors this month", "Meera, your work has become really careless.", "Four invoices this month had the wrong amount. Two were fixed only after the client called.", "You are careless with details.", "There have been some mistakes in your work lately.", "Two clients queried their bills, and finance spent a day correcting them.", "I copy figures by hand from two different sheets, and I rush at the end of the day.", "If I could use one source sheet and have a second person check the total before sending.", "Use one source sheet, have a colleague check each total, and we review the errors in two weeks."],
+["Arjun", "Sales Executive", "perf", "Missing targets", "Results are well below the team.", "Arjun has reached about 40 percent of his monthly target for three months in a row.", "your last three months' targets", "Arjun, you are just not putting in enough effort.", "You closed about 40 percent of target in each of the last three months. The team average was 85.", "You are underperforming, and you know it.", "Your numbers have not been great.", "The team missed its quarterly goal, and I had to explain the gap to the regional head.", "Many of my leads are in a region where I have not had enough product training, so I struggle with their questions.", "If I could shadow a senior colleague on three calls and get a short product refresher.", "Shadow three senior calls this week, I arrange a product refresher, and we review your numbers on the 15th."],
+["Kavya", "Support Associate", "perf", "Not following the process", "Steps are skipped to save time.", "Kavya closes customer tickets without writing the resolution notes.", "closing tickets without notes", "Kavya, you think the rules do not apply to you.", "In the last two weeks, 18 of your 60 closed tickets have no resolution notes.", "You never follow the process.", "Some of your tickets are not up to standard.", "Customers wrote back and had to explain everything again, because the next agent had no history.", "The notes field takes extra time, and my ticket count is tracked daily, so I skip it when I am busy.", "If the notes were a quick template, and the daily count allowed for the time they take.", "Use the notes template on every ticket, I check how the daily count treats that time, and we review ten tickets Friday."],
+["Imran", "Project Coordinator", "perf", "Wrong priorities", "Time goes to the less important work.", "Imran has spent days polishing an internal deck while a client deliverable waits.", "how you are spending your time this week", "Imran, you have no sense of priorities.", "This week you spent about two days on the internal deck, and Wednesday's client deliverable has not started.", "You always work on the wrong things.", "I feel your priorities are a bit off.", "The client deliverable is at risk, and two colleagues had to drop their own work to help.", "I thought senior leaders would see the internal deck first, so I wanted it to look right.", "If you could tell me at the start of the week which task comes first.", "We agree your top two priorities each Monday, you start the client work today, and we check in tomorrow at noon."],
+["Sneha", "Product Specialist", "beh", "Negative in meetings", "Ideas get shot down before they are heard.", "Sneha often dismisses colleagues' ideas in team meetings.", "how our team meetings have been going", "Sneha, you have a negative attitude.", "In the last three meetings you said 'that will not work' before colleagues finished, without offering an alternative.", "You are always so negative.", "You do not seem very supportive in meetings.", "Two colleagues have stopped sharing ideas, and our planning discussions have got thinner.", "I have seen similar ideas fail before, and I feel nobody wants to hear about the risks.", "If I could raise risks as a separate item, with time to suggest what we could do about them.", "Raise risks together with one alternative, I add a short risks slot to the agenda, and we review in a month."],
+["Vikram", "Customer Executive", "beh", "Frequent lateness", "Shifts start late again and again.", "Vikram arrives 20 to 30 minutes after his shift starts several times a week.", "your start times", "Vikram, you clearly do not respect working hours.", "In the last two weeks you arrived after 9:30 on seven of ten days. Your shift starts at 9:00.", "You are never on time.", "Your timing is not great these days.", "The phone queue was uncovered for half an hour, and colleagues took extra calls.", "My commute changed after my family moved, and the traffic on that route is unpredictable.", "If I could start at 9:30 and finish at 6:30.", "We trial a 9:30 start for a month, you message me before 9:00 if later, and we review in four weeks."],
+["Nisha", "Senior Analyst", "beh", "Dominating discussions", "One voice takes all the airtime.", "Nisha talks over colleagues and takes most of the time in discussions.", "how discussions have been going in the team", "Nisha, you are very overbearing.", "In Tuesday's planning meeting you spoke for about half of the 40 minutes and interrupted two colleagues.", "You always dominate every discussion.", "You can be a bit much in meetings.", "Two newer team members did not get to share their updates, so I followed up separately.", "I get excited and want to move quickly. I did not realise I was interrupting.", "If you could give me a quiet signal, and if I made notes to share after others have spoken.", "Let colleagues finish before adding a point, I invite quieter members by name, and we check in after next Tuesday."],
+["Karthik", "Finance Analyst", "beh", "Curt or sarcastic messages", "Emails and chats sound harsh.", "Karthik's emails to colleagues often sound curt or sarcastic.", "the tone of some recent emails", "Karthik, you are rude to people.", "On Monday you wrote to the design team, 'As I already said, please read before replying.' On Wednesday: 'Obviously this is wrong.'", "You are always rude in your emails.", "Some of your messages come across badly.", "The design lead said they would rather not work with you, and a joint review slipped by two days.", "I am usually in a hurry and I write short messages. I did not mean them to sound rude.", "If I could reread before sending, and ask a question instead of pointing out the mistake.", "Reread important emails before sending, phrase corrections as questions, and send the design lead a note to restart the review."],
+["Divya", "Senior Executive", "change", "Resisting change", "The old way continues after a switch.", "Divya keeps using the old process after the team moved to a new tool.", "the move to the new tracking tool", "Divya, you are resistant to change.", "Since the new tool went live four weeks ago, your tasks have been missing from it on 12 of 15 working days.", "You always resist everything new.", "You are not really embracing the new tool.", "I cannot see your progress in the weekly report, and teammates have asked twice where your tasks stand.", "The old sheet is faster for me, and nobody showed me how the new tool handles my kind of tasks.", "If someone could spend 30 minutes showing me how to set up my recurring tasks.", "A colleague shows you the recurring-task setup tomorrow, you update the tool daily from Monday, and we review next Friday."],
+["Aman", "Analyst", "team", "Conflict between teammates", "Two people are in open disagreement.", "Aman and a colleague have been arguing openly over who owns a shared task.", "the disagreement with your colleague", "Aman, you cannot get along with anyone.", "On Thursday you raised your voice in stand-up over the vendor report, and on Friday sent the whole thread to the team.", "You are always fighting with your colleague.", "There is a lot of tension between you two.", "The report is still unowned, and the team has gone quiet and avoids the topic.", "I have done most of that report for two months, and I feel my colleague takes the credit.", "If we could agree who owns which part of the report and write it down.", "We meet tomorrow to split ownership in writing, you speak to your colleague before involving the group, and I check in next week."],
+["Pooja", "Business Analyst", "team", "Not sharing information", "Work stays on one person's laptop.", "Pooja holds back updates and files that teammates need.", "how information flows in the team", "Pooja, you do not work like a team player.", "The pricing file you updated on Tuesday stayed on your laptop until Thursday.", "You never share anything.", "You could communicate more.", "Two colleagues sent the client the old prices, and we had to reissue the quotes.", "I only share things when they are finished, because I do not want to send something half done.", "If we had a shared folder where a draft is clearly marked as a draft.", "Save work to the shared folder the same day, marked draft until final, and we check it together on Friday."],
+["Faisal", "Team Member", "team", "Refusing to help", "Requests for support are turned down.", "Faisal says it is not his job when colleagues ask for help.", "requests for help from colleagues", "Faisal, you are selfish with your time.", "Last week two colleagues asked for help with the reconciliation sheet, and both times you said it is not your job.", "You never help anyone.", "You could be more helpful to the team.", "The reconciliation finished a day late, and one colleague now feels they cannot ask you for anything.", "I have my own deadlines, and I do not want to take on work that does not count in my goals.", "If helping others counted in my goals, and if people asked me with some notice.", "Help with requests under 30 minutes, say when you cannot, I add team support to your goals, and we review next month."],
+["Ananya", "Account Manager", "team", "Taking credit or blaming others", "A colleague's work is presented as one's own.", "Ananya presented a colleague's analysis as her own in a client meeting.", "Tuesday's client presentation", "Ananya, you are dishonest.", "On Tuesday you presented the market analysis as your own, then said the questioned figure came from Tara's section.", "You always take credit for other people's work.", "There is a feeling that you do not give credit.", "Tara feels unseen, and the client now thinks Tara made the error, although you both approved the figure.", "I was nervous presenting alone, and I did not think about how it sounded.", "If I mentioned Tara at the start, and we presented the analysis together next time.", "Correct this with the client and Tara, credit contributors in every presentation, and we review in two weeks."],
+["Suresh", "Operations Executive", "team", "Gossip about colleagues", "Personal matters are talked about.", "Suresh talks about a colleague's personal affairs when she is not there.", "conversations in the pantry and on the team chat", "Suresh, you are a gossip.", "Last week you told two colleagues in the pantry why Lakshmi took leave, and joked about it in the team chat.", "You are always gossiping about people.", "Some of your conversations are not appropriate.", "Lakshmi asked to sit away from the team, and two others now watch what they say around you.", "I did not mean to hurt anyone. It felt like casual talk and I did not think it would spread.", "If I understood where the line is, and could apologise to Lakshmi properly.", "Apologise to Lakshmi in person this week, keep colleagues' personal matters out of conversation, and I check in at month end."],
+["Dev", "Associate", "prof", "Slow to respond", "Messages wait days for an answer.", "Dev takes two to three days to reply to messages and emails.", "replies to messages", "Dev, you ignore people.", "Four messages from sales waited two to three days for a reply, including the pricing question on the 3rd.", "You never reply to anyone.", "Communication from you could be better.", "Sales lost a day waiting, and they now bring their questions to me instead of you.", "I get a lot of messages and the important ones get buried.", "If I could block time to check messages twice a day, and use a flag for urgent ones.", "Check messages at 11 am and 4 pm, reply to urgent ones within four hours, and we review in two weeks."],
+["Isha", "Account Executive", "prof", "Unprepared for meetings", "Client meetings start without reading the brief.", "Isha often goes to client meetings without having read the briefing.", "preparation for client meetings", "Isha, you are lazy about preparation.", "You had not read the briefing at your last three client meetings, and on Monday could not answer the renewal question.", "You never prepare.", "You could be better prepared.", "I had to answer for you in front of the client, who asked whether we manage their account properly.", "I get the notes late the evening before, and I have other meetings back to back.", "If I could get the notes two days before and block 30 minutes to read them.", "I send notes two days ahead, you block 30 minutes to read them, and send a three-line summary the evening before."],
+["Harsh", "Support Executive", "cust", "Poor tone with customers", "A customer complained about a call.", "A customer complained about Harsh's tone on a recorded call.", "a recent call with a customer", "Harsh, you were rude to a customer.", "On Wednesday's recorded call you said 'As I told you before' and ended the call after eight minutes without solving the problem.", "You are always short with customers.", "There was a complaint about how you handled a call.", "The customer complained, and the issue is still open, so another agent has to take the call again.", "It was my fifth difficult call that morning and I was tired.", "If I could take a short break after a hard call, and have a phrase to calm myself.", "We listen to the recording tomorrow, call the customer back together, and you take a short break after any difficult call."],
+["Rhea", "Executive", "conduct", "Confidentiality slip", "Sensitive data shared with the wrong people.", "Rhea posted a confidential salary sheet in a group chat by mistake.", "the salary file shared on Monday", "Rhea, you have been very irresponsible.", "On Monday at 3 pm the salary sheet was posted in the team chat, and it stayed there for about 40 minutes.", "You are always careless with sensitive information.", "There was a mistake with a file.", "Eleven people could see everyone's pay, and I had to report it to HR, who must now review it.", "I meant to send it to you in a direct message, and I picked the wrong chat.", "If I could check the recipient before sending sensitive files.", "Complete the data-handling refresher this week, check recipients before sending sensitive files, and I update you after HR's next steps.", 1],
+["Nikhil", "Executive", "conduct", "Inappropriate remarks", "A colleague complained about comments made.", "A colleague complained about remarks Nikhil made about their appearance.", "a complaint I have received", "Nikhil, you clearly have no respect for people.", "On Tuesday in the open office you told a colleague, 'You should dress like that more often,' and two people heard it.", "You are always inappropriate.", "Some of your comments are not okay.", "The colleague felt uncomfortable and has asked to move seats.", "I meant it as a compliment. I did not think it would bother anyone.", "If I understood which comments are not acceptable at work.", "Stop commenting on colleagues' appearance, HR takes the next steps under policy, and you complete the conduct training this month.", 1],
+["Gauri", "Senior Associate", "grow", "Lost motivation", "A once-engaged person has gone quiet.", "Gauri used to volunteer ideas but has been quiet for the last two months.", "how things have been for you at work", "Gauri, you have lost your motivation.", "For two months you have shared no updates in the weekly meeting, and did not volunteer for the two new projects.", "You have completely checked out.", "You seem different these days.", "The new projects went to less experienced people, and I miss your input on client planning.", "I was passed over for the lead role, and I have not been sure where I stand since.", "If I could understand what I need to do to be considered next time.", "We map the skills you need for the next lead role, you pick one project to own, and we review monthly."],
+["Varun", "Senior Analyst", "well", "Signs of burnout", "Long hours, fatigue and small mistakes.", "Varun has worked late for weeks, looks tired and has started making small errors.", "your workload", "Varun, you need to learn to manage your time.", "For six weeks you have sent emails after 10 pm on most nights, and you worked the last two Sundays.", "You are overworking yourself.", "You look tired lately.", "I have seen three small errors in your reports, which is not like you, and I worry how long you can keep this up.", "I took on extra work when a colleague left, and I did not want to say it was too much.", "If some of the extra work could move to others, or the deadlines could be spaced out.", "We move two of your tasks to others today, you leave on time for two weeks, and we check in next Friday."],
+["Sameer", "Designer", "grow", "Defensive about feedback", "Every comment becomes an argument.", "Sameer explains or argues every time he receives feedback.", "how our review sessions go", "Sameer, you cannot take feedback.", "In the last three reviews you listed reasons your draft was right before I finished, and two changes were not made.", "You always get defensive.", "You are not very receptive.", "The drafts reached the client with the same issues, and I now spend extra time double-checking.", "I put a lot of effort into the drafts, and it feels like my work is being rejected.", "If I could get the feedback in writing first, and have a day to think before we talk.", "I send feedback in writing a day before, you mark what you will change and what to discuss, and we meet."],
+["Neha", "Associate", "grow", "Not taking initiative", "Tasks are done, but nothing more.", "Neha completes assigned tasks but rarely proposes ideas or takes extra responsibility.", "your growth plans", "Neha, you have no ambition.", "In six months you completed every assigned task, but raised no ideas in planning and asked for no new responsibility.", "You never take any initiative.", "I would like to see more from you.", "Your promotion discussion next quarter will have little evidence of readiness, and I want you to show your strengths.", "I was not sure whether ideas were welcome, and I did not want to overstep.", "If I knew which areas I could take ownership of.", "You pick one process to improve and present it next month, I give you an area to own, and we check in fortnightly."],
+["Sandeep", "New joiner", "onb", "New joiner not settling in", "Three months in, still struggling.", "Sandeep joined three months ago and still struggles, and he rarely asks questions.", "how your first three months have gone", "Sandeep, you are not catching on quickly.", "Three of your last five tasks needed major corrections, and you have raised no questions in our one-to-ones.", "You are not learning fast enough.", "I expected you to be further along.", "I spend about five hours a week fixing tasks, and I worry you are working alone without enough support.", "Everyone looks busy, and I did not want to disturb them with basic questions.", "If I had a buddy to ask, and a checklist of what I should know by now.", "I pair you with a buddy from today, you bring two questions to each one-to-one, and we review in four weeks."],
+["Pranav", "Senior Executive", "well", "Frequent short-notice absences", "Leave keeps being taken at the last minute.", "Pranav has called in sick on short notice eight times in two months, often on a Monday or just before a deadline.", "your recent absences", "Pranav, I think you are taking advantage of sick leave.", "In two months you were absent on eight days, six with a message after 9 am, and four were Mondays.", "You are always off sick.", "You seem to be away a lot.", "The Monday handover was missed three times, and colleagues covered your calls without notice.", "I have had health problems and a family matter at home, and I did not know how much to share.", "If I could tell you early when I will be off, and work from home on the harder days.", "Message me before 8:30 am if you cannot work, we explore flexible options within policy, and we check in in three weeks."],
+["Anita", "Team Lead", "well", "Returning after a long leave", "Someone is back after months away.", "Anita is back after four months of medical leave, and a lot has changed in her team.", "how your return is going", "Anita, a lot has changed, so you will have to catch up fast.", "You have been back for two weeks, skipped two team calls, and your client accounts have not yet come back to you.", "You are taking a long time to settle.", "You do not seem fully back yet.", "Two colleagues are still covering your clients on top of their own work, and I want you supported, not rushed.", "I feel behind, and I do not want to ask too many questions.", "If I could return to full work gradually and have a short catch-up on what has changed.", "You take back accounts gradually over three weeks, a colleague catches you up this week, and we meet each Friday."],
+["Rakesh", "Associate", "change", "Upset by a reorganisation", "Reaction to a restructure is hostile.", "After the team was reorganised, Rakesh has openly criticised the change and has not taken part in the new planning.", "how you have reacted since the reorganisation", "Rakesh, you need to stop complaining and accept the change.", "In two team meetings you called the new structure a waste of time, and you have not joined the weekly planning call.", "You are always complaining about the change.", "You do not seem on board.", "Two teammates now repeat those comments, and your part of the weekly plan has gone unreviewed.", "I feel the change was decided without asking us, and I do not know what it means for my role.", "If I could understand my role in the new structure and raise my concerns in the right place.", "I explain your role this week, you raise concerns with me in one-to-ones, you join planning from Monday, and we review in a month."],
+["Manish", "Executive", "conduct", "Cutting corners", "Rules are bent to hit the numbers.", "Manish has been marking quality checks as complete before they are done.", "the quality checks you marked as complete", "Manish, you are being dishonest.", "In last week's audit, 9 of the 30 checks you marked complete had no supporting documents.", "You always cheat on the process.", "There are some concerns about your checks.", "A client audit could cost us the contract, and I must report these gaps to my manager.", "The checks take a long time, and I am measured on how many I close each day.", "If the daily number matched the time the checks need, and the process were simpler.", "Complete each check before marking it, attach documents to the nine open ones by Friday, and I raise the target with my manager.", 1],
+["Tanvi", "Account Manager", "cust", "Overpromising to a client", "Commitments are made that the team cannot meet.", "Tanvi promised a client a delivery date without checking with the delivery team.", "the delivery date you gave the client", "Tanvi, you cannot keep making promises we cannot keep.", "On Tuesday you told the client delivery would be Friday. The delivery team had said the earliest was the following Wednesday.", "You always promise too much.", "Some client commitments have been unrealistic.", "The delivery team worked two late nights, and the client is upset about the date.", "I wanted to win the order, and I thought we could manage if we pushed.", "If I could check dates with the delivery team before I tell the client.", "Confirm dates with delivery first, call the client with me today to reset expectations, and we review open promises Friday."],
+["Rajesh", "Team Lead", "cust", "Clashing with another department", "Two teams blame each other.", "Rajesh's emails to the sales team have turned into blame, and the two teams barely speak.", "your working relationship with the sales team", "Rajesh, you are making enemies in the company.", "In two weeks you copied senior managers on three emails listing sales mistakes, and did not invite them to Monday's review.", "You are always blaming other teams.", "There seems to be some friction with other teams.", "The head of sales complained to my manager, and a joint client report is now late.", "Their late inputs have cost my team weekends, and I felt nobody listened.", "If we could agree input deadlines together, and if I could raise delays with them first.", "Speak to the sales lead this week, raise delays with them before copying anyone, and I set up a meeting to agree input deadlines."],
+["Ritu", "New joiner", "onb", "Struggling near the end of probation", "The confirmation decision is close.", "Ritu has two weeks left in her probation, and her results are below what the role needs.", "your probation review", "Ritu, I am not sure you are right for this role.", "In three months you met two of the five agreed targets, and four deliverables needed major changes.", "You are not meeting expectations at all.", "Things have not gone as well as I hoped.", "The probation decision is in two weeks, and I cannot confirm you without clear improvement.", "I did not understand the quality expected, and I did not want to keep asking.", "If I could see a good example, and review my targets with you every week.", "I share two strong examples today, we agree three targets for two weeks, and we meet every other day for ten minutes."],
+["Ajay", "Senior Associate", "review", "Disagreeing with a rating", "A review turns into a challenge.", "Ajay received a 'meets expectations' rating and believes he deserved higher.", "your rating from the annual review", "Ajay, you are not being realistic about your performance.", "You met three of your four goals. The fourth, the vendor project, finished six weeks late.", "You always think you deserve more.", "Your view of your rating seems different from mine.", "This rating sets your bonus band, and I want you to understand the reasons so it does not surprise you again.", "I led two extra projects that were not in my goals, and I feel they were not counted.", "If we could add the extra work to the review and agree what a higher rating needs.", "I review your two extra projects with HR, we list what a higher rating needs, and we meet each quarter."],
+["Lavanya", "Associate", "review", "Asking for a promotion too early", "Someone wants to move up before being ready.", "Lavanya has asked for a promotion after one year, but her work is not yet at the next level.", "your request for a promotion", "Lavanya, you are not ready, and you should not ask yet.", "You manage your own tasks well. The next level needs you to lead a project and guide others, and you have led none this year.", "You are not senior enough.", "I am not sure you are quite there yet.", "If I put you forward now, the panel would lack the evidence, and I do not want you turned down.", "I have worked hard, and I thought one year of good ratings was enough.", "If I knew exactly what I need to show, and could try leading something.", "You lead the next vendor project with my support, we agree what the panel needs, and we revisit in six months."],
+["Kiran", "Developer", "remote", "Hard to reach when working remotely", "Messages go unanswered during work hours.", "Kiran works from home and is often unreachable for hours.", "staying in touch while you work remotely", "Kiran, I do not think you are working properly at home.", "On three days this week you showed as away from 10 am to 2 pm, and my Wednesday call went unanswered until 3 pm.", "You are never available when working from home.", "I am not sure how you are working at home.", "A client question waited four hours, and the team has stopped sending you urgent requests.", "I do my focus work in the morning with notifications off, and I did not know I should tell anyone.", "If we agreed core hours when I am reachable, and I could mark my focus time in the calendar.", "We agree core hours of 11 to 5 with 30-minute replies, you block focus time in the shared calendar, and we review in two weeks."],
+["Zoya", "Executive", "remote", "Cameras off and silent in meetings", "Someone joins calls but does not take part.", "Zoya joins video meetings with her camera off and rarely speaks.", "how you take part in our team calls", "Zoya, you look disinterested in meetings.", "In the last four team calls your camera was off and you spoke once, and Thursday's request for your update went unanswered.", "You never take part.", "You do not seem very present in meetings.", "I could not tell whether you had followed the discussion, and the team has stopped asking for your views.", "I have a poor connection at home, and I felt shy because others speak a lot.", "If I could send my update in writing beforehand, and have my camera on when my connection is good.", "Send your update in chat before the call, speak once in each meeting, and I invite you by name on topics you know."],
+["Sunil", "Team Lead", "lead", "Micromanaging the team", "A team lead checks everything.", "Sunil, a new team lead, reviews every task of his team and redoes their work himself.", "how you work with your team", "Sunil, you are a control freak.", "Last week you reviewed every document your team sent and rewrote six yourself, and two people are waiting for your approval.", "You do not trust anyone.", "You are very involved in your team's work.", "Work has slowed, two members feel distrusted, and you worked late three nights.", "I am afraid of mistakes reaching my manager.", "If I knew which tasks I must check and which I can let go.", "You review three high-risk tasks and delegate the rest with clear standards, give feedback instead of rewriting, and we check in weekly."],
+["Meghna", "Senior Associate", "lead", "Managing a former peer", "The reporting line has changed.", "You were promoted, and Meghna, a former peer, now reports to you and is slow to follow your requests.", "working together now that I am your manager", "Meghna, I am your manager now, so you will have to follow me.", "Two tasks I assigned in meetings were not done, and on Monday you told the team you would 'do it your way'.", "You are refusing to accept me as your manager.", "I feel things have changed between us.", "The tasks delayed the team report, and the rest of the team is watching how we handle this.", "It is awkward for me, and I feel my experience was not recognised.", "If you asked for my advice before deciding, and my experience was used in the team.", "I ask for your input before assigning tasks, you tell me privately when you disagree, you lead the onboarding guide, and we meet fortnightly."],
+["Bharat", "Senior Executive", "conflict", "Challenging your decision in public", "Disagreement is voiced in front of the team.", "Bharat openly argued against your decision in a team meeting.", "how we handle disagreement", "Bharat, you embarrassed me in front of the team.", "On Wednesday you called my shift-roster decision 'badly thought out', and repeated it when I offered to discuss it afterwards.", "You always challenge me.", "You seem to disagree with me quite a lot.", "The team went quiet, the roster discussion ran out of time, and two colleagues asked if there is a problem between us.", "The change affects my family time, and I did not think I would be heard in private.", "If I could bring my concerns to you before the meeting and understand how the roster was decided.", "Raise concerns with me before a decision is shared, I explain how the roster was decided today, and we look at one change."],
+["Shreya", "Associate", "conflict", "Going over your head", "A concern is taken to a senior leader first.", "Shreya emailed your manager about her workload without talking to you first.", "the email to my manager", "Shreya, you went behind my back.", "On Tuesday you emailed my manager about your workload without speaking to me, though we met on Monday.", "You always go to my boss.", "I feel some things are being taken higher.", "My manager asked me about it without any background, and I could not help you sooner.", "I did not think my concerns would change anything, so I went to someone senior.", "If you would listen first and make changes to my workload.", "Bring workload concerns to me first and I reply within two days, I review your tasks this week, and we check in two weeks."],
+["Aditya", "Senior Analyst", "exit", "A high performer resigns", "A key person has given notice.", "Aditya, one of your strongest performers, has resigned after three years.", "your decision to leave", "Aditya, I am disappointed that you did not give us a chance.", "You gave notice on Monday, your last day is in 30 days, and you lead two client projects still in progress.", "You are leaving us in trouble.", "I heard you are planning to leave.", "The projects need a plan so clients are unaffected, and I want your remaining weeks to go smoothly.", "I was not growing in my role, and I received a better offer.", "If the handover could be planned properly, and I could train a colleague on the projects.", "We agree a handover plan this week, you brief a colleague on each project, and we meet weekly until your last day."],
+["Fatima", "Executive", "exit", "Low effort during the notice period", "Handover slips after resignation.", "Fatima resigned and is now doing much less during her notice period.", "your notice period", "Fatima, you have stopped caring, and that is unprofessional.", "In ten days you were late four times, two handover items are not done, and you were unreachable on Tuesday.", "You are being irresponsible in your notice period.", "You seem checked out these days.", "Two handover items are still open, and your replacement has not been briefed.", "I feel the team has already moved on, and I do not know what is expected of me.", "If I knew exactly what to finish, and had help prioritising.", "We agree a final handover list today, you finish two items by Wednesday and brief your colleague, and we meet every other day."]
+].map(function(a,i){return{id:i,name:a[0],role:a[1],cat:a[2],title:a[3],blurb:a[4],intro:a[5],topic:a[6],openWeak:a[7],sb:a[8],sbWeak:a[9],sbVague:a[10],impact:a[11],reason:a[12],help:a[13],plan:a[14],serious:!!a[15]}});
+
+var LOOKS=[{skin:'#A8643A',hair:'#1F1A17',shirt:'#F9AB00'},{skin:'#C68642',hair:'#2B1B12',shirt:'#EA4335'},{skin:'#8D5A3B',hair:'#1F1A17',shirt:'#34A853'},{skin:'#D9A066',hair:'#3A2616',shirt:'#4285F4'},{skin:'#B97A4B',hair:'#1F1A17',shirt:'#FBBC04'}];
+function faceP(m){return {
+ neutral:{bl:'70,62 90,62',br:'110,62 130,62',mouth:'M82 113 Q100 117 118 113',fill:'none',label:'Calm'},
+ tense:{bl:'70,65 90,60',br:'110,60 130,65',mouth:'M83 115 L117 115',fill:'none',label:'Tense'},
+ defensive:{bl:'70,57 90,64',br:'110,64 130,57',mouth:'M82 119 Q100 108 118 119',fill:'none',label:'Defensive'},
+ upset:{bl:'70,66 90,58',br:'110,58 130,66',mouth:'M84 121 Q100 105 116 121',fill:'none',label:'Upset'},
+ open:{bl:'70,60 90,59',br:'110,59 130,60',mouth:'M80 110 Q100 125 120 110',fill:'none',label:'Open'},
+ relieved:{bl:'70,59 90,58',br:'110,58 130,59',mouth:'M76 108 Q100 134 124 108 Z',fill:'#fff',label:'Relieved'}}[m]}
+var G={Rohan:'m',Meera:'f',Arjun:'m',Kavya:'f',Imran:'m',Sneha:'f',Vikram:'m',Nisha:'f',Karthik:'m',Divya:'f',Aman:'m',Pooja:'f',Faisal:'m',Ananya:'f',Suresh:'m',Dev:'m',Isha:'f',Harsh:'m',Rhea:'f',Nikhil:'m',Gauri:'f',Varun:'m',Sameer:'m',Neha:'f',Sandeep:'m',Pranav:'m',Anita:'f',Rakesh:'m',Manish:'m',Tanvi:'f',Rajesh:'m',Ritu:'f',Ajay:'m',Lavanya:'f',Kiran:'m',Zoya:'f',Sunil:'m',Meghna:'f',Bharat:'m',Shreya:'f',Aditya:'m',Fatima:'f'};
+function avatar(m,L,g){var f=faceP(m),fem=g==='f',o='';
+ o+='<svg viewBox="0 0 200 230" aria-hidden="true" focusable="false"><rect x="38" y="168" width="124" height="70" rx="34" fill="'+L.shirt+'"/>';
+ if(fem){
+  o+='<path d="M46 96 C38 34 84 14 104 16 C152 18 164 62 154 100 C158 138 162 164 150 182 L50 182 C38 164 42 134 46 96 Z" fill="'+L.hair+'"/>';
+  o+='<path d="M84 168 Q100 192 116 168 Z" fill="'+L.skin+'"/>';
+ }else{
+  o+='<path d="M82 168 L100 192 L118 168 Z" fill="#fff"/>';
+ }
+ o+='<rect x="88" y="130" width="24" height="42" rx="10" fill="'+L.skin+'"/>';
+ if(fem)o+='<path d="M84 168 Q100 192 116 168 Z" fill="'+L.skin+'"/>';
+ o+='<circle cx="100" cy="86" r="48" fill="'+L.skin+'"/>';
+ if(fem){
+  o+='<path d="M52 90 C46 40 84 26 104 28 C138 30 156 56 148 90 C140 64 120 56 98 62 C76 66 60 72 52 90 Z" fill="'+L.hair+'"/>';
+  o+='<ellipse cx="52" cy="92" rx="6" ry="10" fill="'+L.skin+'"/><ellipse cx="148" cy="92" rx="6" ry="10" fill="'+L.skin+'"/>';
+  o+='<circle cx="52" cy="106" r="4.5" fill="#F9AB00"/><circle cx="148" cy="106" r="4.5" fill="#F9AB00"/>';
+ }else{
+  o+='<path d="M52 82 C50 40 84 28 104 30 C132 32 152 52 148 84 C140 62 124 56 100 56 C78 56 60 64 52 82 Z" fill="'+L.hair+'"/>';
+  o+='<ellipse cx="52" cy="90" rx="6" ry="10" fill="'+L.skin+'"/><ellipse cx="148" cy="90" rx="6" ry="10" fill="'+L.skin+'"/>';
+ }
+ o+='<circle cx="80" cy="84" r="5" fill="#202124"/><circle cx="120" cy="84" r="5" fill="#202124"/>';
+ if(fem)o+='<path d="M73 77 L69 73 M127 77 L131 73" stroke="#202124" stroke-width="2.5" stroke-linecap="round"/>';
+ o+='<polyline points="'+f.bl+'" fill="none" stroke="'+L.hair+'" stroke-width="'+(fem?4:5)+'" stroke-linecap="round"/><polyline points="'+f.br+'" fill="none" stroke="'+L.hair+'" stroke-width="'+(fem?4:5)+'" stroke-linecap="round"/>';
+ o+='<path d="'+f.mouth+'" fill="'+f.fill+'" stroke="'+(fem?'#8E2B3A':'#202124')+'" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+ return o}
+
+/* ---------- varied wording pools: same tone, different words ---------- */
+function pick(a){return a[Math.floor(Math.random()*a.length)]}
+function det(a,id){return a[id%a.length]}
+function P(s){var n=s.name,t=s.topic;return{
+ openBest:["Thanks for making time. I would like to talk about "+t+", and I really want your side of it.","Hi "+n+", thanks for coming. Can we look at "+t+" together? Your view matters here.","Good to see you, "+n+". I would like to talk about "+t+" and hear how it looks from where you sit.","Let us look at "+t+" together. I am genuinely curious how you see it.","I wanted a quick chat on "+t+". I am keen to hear your take."],
+ openOk:["Let us start easy. How is your week going?","How are you doing, really? Anything on your mind before we begin?","Glad we could catch up! What has been keeping you busy lately?","How are things feeling these days?","Come in, take a seat. How has your week treated you so far, and is there anything you would like to share before we get into anything else?"],
+ openWeak:[s.openWeak,"Let me be blunt: this has gone on long enough, and my patience is wearing thin.","We need to talk, and I think you know exactly why.","I keep hearing things lately, and none of them are good.","I will not sugar-coat it, "+n+". This is a problem, and I honestly expected better from you by now."],
+ sbLead:["","","Here is what I noticed. "],
+ sbOk:[s.sbVague,"I have spotted a few things lately that I wanted to raise.","Things have not quite been where I would like them to be.","A few concerns have come up, and I thought we should talk.","Over the past few weeks I have noticed several things that have been on my mind, and I felt it was time we talked about them."],
+ sbWeak:[s.sbWeak,"Everyone has noticed it, and it keeps happening.","This is a pattern with you, and it is not going away.","You know exactly what I am talking about.","You keep doing this, the whole team has noticed, and honestly it is getting embarrassing for all of us."],
+ impLead:["","","Here is why it matters. "],
+ impOk:["It has made life harder for the team.","It has not been great for anyone.","It is making things trickier than they need to be.","That has had a few knock-on effects.","It has made things harder for several people than they needed to be, and we cannot keep ignoring that."],
+ impWeak:[["It is frustrating, and it makes me look bad.",'me'],["If this continues, it could affect your review.",'thr'],["I cannot keep covering for this forever.",'me'],["Upper management keeps asking me why I am not dealing with this.",'me'],["If it does not change, we will have to take this further.",'thr'],["People are starting to talk, and it is not flattering for either of us.",'me'],["Honestly, I am tired of explaining this to upper management every time something goes wrong, and it is starting to wear me down.",'me'],["If this keeps going, I will have no choice but to put it in writing and let your review reflect it.",'thr']],
+ lisBest:["Thanks for telling me. What would help?","That is really useful to know. What would make this easier?","I appreciate you being straight with me. How can I support you?","What do you think needs to change?","If you could change one thing, what would it be?"],
+ lisOk:["Leave it with me. I will sort it out for you.","Do not worry, I will take care of it.","I will have a word with the others and fix it my side.","No problem. I will handle it, and you will not have to think about it again."],
+ lisWeak:["Everyone has reasons. That does not change anything.","Excuses will not help us here.","I have heard that before, and it does not change what happened.","We all have pressure. The rest of the team still manages.","I understand you have your reasons, but at the end of the day the results are what count, and they have not been good enough."],
+ cloLead:["Here is my suggestion: ","Can we agree on this? ","How about this: ","Let us agree on this: ","Shall we try this: "],
+ cloOk:["Let us see how it goes and catch up again soon.","Let us keep an eye on it and check in when we can.","We will take it as it comes and revisit this later.","Let us leave it here for now and see how the next few weeks go. We can always pick it up again."],
+ cloWeak:["Just try to do better.","I just need you to improve.","Please make sure this does not happen again.","Try harder next time and we will not need to meet like this.","I trust you understand how serious this is, and I expect to see a real change from now on without needing to remind you."]}}
+var W={
+ openBest:["You name the topic and invite their view before giving any facts. Their guard drops, and they know what the meeting is about.","Opening with the topic and real curiosity tells them where this is heading, without putting them on trial."],
+ openOk:["Warm, but they can feel something is coming and the purpose stays fuzzy. Name the topic early so they are not left guessing.","Small talk can help, but with no stated purpose they spend the whole time wondering. Say why you are meeting."],
+ openWeak:["A label is a verdict, not something you saw. It starts a fight about who they are instead of what happened.","Opening with pressure or a verdict puts them on the defensive before you have shared a single fact."],
+ sbBest:["This is the Situation (when and where) and the Behaviour (what you saw or heard), as facts that are hard to dispute.","Dates, places and what you actually saw or heard give them something solid to respond to, with no label to push back on."],
+ sbOk:["Better than a label, but words like \"lately\" or \"concerns\" leave them guessing. Bring dates, times and examples.","Vague wording keeps the conversation foggy. Specific facts show you are fair and give them something to work with."],
+ sbWeak:["A label, or a word like \"always\" or \"everyone\", is easy to dispute, and the talk drifts to the exception instead of the problem.","Generalisations start a debate about the exceptions. Facts about one specific moment are much harder to argue with."],
+ impBest:["The Impact is concrete: what actually happened because of the behaviour. That is what makes it matter.","Naming a real effect on the work, the customer or the team gives the facts their weight, with no blame needed."],
+ impOk:["Naming the impact in general terms is a start, but they cannot picture what changed. Say what happened to the work, the customer or the team.","\"Some trouble\" is easy to shrug off. A concrete effect is much harder to wave away."],
+ impMe:["An impact on you sounds like a complaint. Describe the effect on the work, the customer or the team instead.","When the impact is about your reputation, they hear pressure. Name what changed in the work."],
+ impThr:["A warning about consequences shuts the conversation before they have heard the real impact.","Threats make people defend themselves rather than think. Share the real effect first, and keep consequences for later, if ever."],
+ lisBest:["An open question hands the problem-solving to them, and you get a workable idea from the person who knows the work best.","Asking what they need shows you take their side seriously, and it often brings the real obstacle into the open."],
+ lisOk:["Kind, but you take the problem away. They learn nothing new, and now you own it.","Rescuing feels helpful, but they stay dependent and you carry extra work."],
+ lisWeak:["Waving away a reason shuts down the information you need to solve the problem.","When a reason is dismissed, people stop sharing. You lose the one piece of the puzzle only they can see."],
+ cloBest:["A specific action, an owner for each part, a time and a follow-up. You both know what happens next.","Clear actions, clear owners and a check-in date turn a good conversation into a result."],
+ cloOk:["Friendly, but open-ended. No date and no clear action for either of you.","Leaving it open feels gentle, but without a date or an owner, nothing is likely to change."],
+ cloWeak:["\"Do better\" has no measure, no owner and no date. Expect to have this talk again.","A vague wish is not a plan. They will not know what to change, and you will not know what to check."]};
+var R={
+ openBest:["Okay, go ahead. I am listening.","Sure. It is good to be asked for my side.","Okay. Let us talk."],
+ openOk:["Good, busy! Was there something specific?","Fine, thanks. Is this about something in particular?","Busy as usual. Should I be worried about anything?"],
+ openWeak:["That feels like an attack. I am not sure that is fair.","Wait, what is this about? You are making it sound like I did something terrible.","Okay... that is not a great way to start. Should I be worried?","I did not expect this. It sounds like you have already made up your mind."],
+ sbBest:["Yes, I can see that.","Hmm, yes. That is accurate.","Wow, I had not realised it added up like that.","That is fair. I cannot argue with the facts."],
+ sbOk:["Can you tell me exactly what you mean?","Which things? I am not sure what you are referring to.","Concerns from whom? I would like to understand."],
+ sbWeak:["That is not fair. There are times when it was not like that.","\"Everyone\"? Who exactly? I do not recognise that.","I do not think that is a fair summary of what happened."],
+ impBest:["Oh. I did not realise that was the effect.","I had not thought about who else it touched.","That is more serious than I assumed.","I see. I was only looking at it from my side."],
+ impOk:["What kind of trouble? I would like to know specifically.","Okay. How big a problem is it, honestly?","Sorry. I am not sure how serious this is."],
+ impMe:["So this is about how it looks for you?","Okay... so it is mainly a problem for you."],
+ impThr:["Is that a warning?","Are you saying my job is at risk?"],
+ lisOk:["Okay. Thanks.","Thank you. That is a relief, I suppose.","Alright. If you think that is best."],
+ lisWeak:["Then there is no point explaining.","Fine. I will not bother explaining next time.","It feels like you have already decided."],
+ cloBest:["Yes, that works. Thank you for hearing me out.","That sounds fair. I can commit to that.","Good, I feel much clearer about what I need to do.","Okay, I like that. Thanks for being open about it."],
+ cloOk:["Sure.","Alright. Fine.","Okay. I will keep that in mind."],
+ cloWeak:["Okay.","Alright, I will try.","Understood."]};
+function mk(q,t,say,mood,tr,cl,why,tag){return{q:q,t:t,say:say,mood:mood,tr:tr,cl:cl,why:why,tag:tag}}
+function pickTwo(oks,weaks){var r=Math.random(),a=[],i;
+ function take(arr,k){var c=arr.slice(),out=[];while(out.length<k&&c.length){out.push(c.splice(Math.floor(Math.random()*c.length),1)[0])}return out}
+ if(r<0.45)a=take(oks,1).concat(take(weaks,1));else if(r<0.75)a=take(weaks,2);else a=take(oks,2);
+ return a}
+function buildSteps(s){var n=s.name,p=P(s);
+ /* step 1 */
+ var s1b=[mk('best',pick(p.openBest),pick(R.openBest),'neutral',2,1,pick(W.openBest),'Clear purpose, two-way')];
+ var s1o=p.openOk.map(function(t){return mk('ok',t,pick(R.openOk),'tense',1,0,pick(W.openOk),'Friendly, unclear purpose')});
+ var s1w=p.openWeak.map(function(t){return mk('weak',t,pick(R.openWeak),'defensive',-2,-1,pick(W.openWeak),'Judgement or pressure')});
+ /* step 2 */
+ var s2b=[mk('best',pick(p.sbLead)+s.sb,pick(R.sbBest),'open',2,2,pick(W.sbBest),'Situation + Behaviour')];
+ var s2o=p.sbOk.map(function(t){return mk('ok',t,pick(R.sbOk),'tense',0,1,pick(W.sbOk),'Too vague')});
+ var s2w=p.sbWeak.map(function(t){return mk('weak',t,pick(R.sbWeak),'upset',-2,-1,pick(W.sbWeak),'Judgement or generalisation')});
+ /* step 3 */
+ var s3b=[mk('best',pick(p.impLead)+s.impact,pick(R.impBest),'open',2,2,pick(W.impBest),'Impact')];
+ var s3o=p.impOk.map(function(t){return mk('ok',t,pick(R.impOk),'tense',0,1,pick(W.impOk),'Vague impact')});
+ var s3w=p.impWeak.map(function(x){var me=x[1]==='me';return mk('weak',x[0],pick(me?R.impMe:R.impThr),me?'defensive':'upset',me?-1:-2,me?0:-1,pick(me?W.impMe:W.impThr),me?'About me, not the work':'Threat')});
+ /* step 4 */
+ var s4b=[mk('best',pick(p.lisBest),s.help,'open',2,2,pick(W.lisBest),'Open question')];
+ var s4o=p.lisOk.map(function(t){return mk('ok',t,pick(R.lisOk),'neutral',1,0,pick(W.lisOk),'Rescuing')});
+ var s4w=p.lisWeak.map(function(t){return mk('weak',t,pick(R.lisWeak),'upset',-2,-1,pick(W.lisWeak),'Dismissive')});
+ /* step 5 */
+ var s5b=[mk('best',pick(p.cloLead)+s.plan,pick(R.cloBest),'relieved',2,2,pick(W.cloBest),'Clear agreement')];
+ var s5o=p.cloOk.map(function(t){return mk('ok',t,pick(R.cloOk),'neutral',0,-1,pick(W.cloOk),'Open-ended')});
+ var s5w=p.cloWeak.map(function(t){return mk('weak',t,pick(R.cloWeak),'tense',-1,-2,pick(W.cloWeak),'Vague')});
+ function wc(t){return t.trim().split(/\s+/).length}
+ function ch(b,o,w){var best=b[0],bl=wc(best.t),set,tries=0,extreme;
+  do{set=b.concat(pickTwo(o,w));tries++;var lens=set.filter(function(c){return c!==best}).map(function(c){return wc(c.t)});
+   var longest=lens.every(function(l){return l<bl}),shortest=lens.every(function(l){return l>bl});extreme=longest||shortest}
+  while(extreme&&tries<24&&Math.random()<0.93);
+  return shuffle(set)}
+ return [
+ {n:'Open the conversation',narr:'Your one-to-one with '+n+' begins. '+s.intro,line:pick(["Hi. You wanted a chat?","Hi. You wanted to see me?","Hello. Is everything okay?","Hi. Was there something you wanted to discuss?"]),mood:'tense',prompt:pick(['How do you start?','What is your opening line?','The meeting begins. What do you say first?']),ch:ch(s1b,s1o,s1w)},
+ {n:'State the facts',narr:n+' is listening. Now give the facts of what happened.',line:pick(['Go ahead.','Okay, I am listening.','Sure. What is it?']),mood:'neutral',prompt:pick(['What do you say about what you saw?','How do you put the facts to '+n+'?','What do you say next?']),ch:ch(s2b,s2o,s2w)},
+ {n:'Explain the impact',narr:n+' accepts the facts. Now explain why it matters.',line:pick(['Okay. So?','And what does that mean?','Right. Why does it matter?']),mood:'tense',prompt:pick(['What do you say about the effect?','How do you explain why it matters?','What do you say about what changed because of it?']),ch:ch(s3b,s3o,s3w)},
+ {n:'Listen to their side',narr:n+' takes a breath and explains.',line:s.reason,mood:'tense',prompt:pick(['How do you respond?','What do you say to '+n+'?','How do you take that in?']),ch:ch(s4b,s4o,s4w)},
+ {n:'Agree the next step',narr:'You are close to the end. Agree what happens next.',line:pick(['So what now?','Where do we go from here?','So what happens next?']),mood:'neutral',prompt:pick(['How do you close?','How do you wrap up the conversation?','What do you say to end the meeting?']),ch:ch(s5b,s5o,s5w)}]}
+function runSteps(s){if(!ST.run||ST.run.id!==s.id)ST.run={id:s.id,st:buildSteps(s)};return ST.run.st}
+
+var ENDS={great:{h:'A shared plan',p:'leaves knowing exactly what happened, why it mattered and what to do next, and trusts you more than when the conversation began.'},mixed:{h:'A fragile truce',p:'agreed to carry on, but some of the conversation stayed vague or tense, so the next step may not be clear.'},poor:{h:'A closed door',p:'left defensive and without a plan. Labels, threats and vague closings make people stop listening.'}};
+var RATE={best:{l:'Strong choice',s:'✓'},ok:{l:'Partly works',s:'~'},weak:{l:'Needs a rethink',s:'!'}};
+var PTS={best:2,ok:1,weak:0};
+function esc(t){return String(t).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;')}
+function clamp(v){return Math.max(0,Math.min(10,v))}
+function shuffle(a){a=a.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=a[i];a[i]=a[j];a[j]=t}return a}
+function say(t){$('live').textContent='';setTimeout(function(){$('live').textContent=t},40)}
+/* Remembers, on this device only, which situations were practised in the last 7 days. Saves no personal details. */
+var KEY='mcg.rehearsed.v1',DAY=7*24*60*60*1000,MEM={};
+function memLoad(){var o={};try{o=JSON.parse(localStorage.getItem(KEY)||'{}')||{}}catch(e){o=MEM}
+ var now=Date.now(),clean={};Object.keys(o).forEach(function(k){if(typeof o[k]==='number'&&now-o[k]<DAY&&o[k]<=now+60000)clean[k]=o[k]});MEM=clean;return clean}
+function memSave(){try{localStorage.setItem(KEY,JSON.stringify(MEM))}catch(e){}}
+function memMark(id){memLoad();MEM[id]=Date.now();memSave()}
+function memKnown(id){return !!memLoad()[id]}
+function memClear(){MEM={};try{localStorage.removeItem(KEY)}catch(e){}}
+var ST;
+function fresh(){ST={view:'home',cat:'',sc:null,step:0,trust:4,clar:2,score:0,picks:[],help:false}}
+fresh();
+var app=$('app'),hero=document.querySelector('.hero');
+var RESET_SVG='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 1 0 3-6.7"/><path d="M3 4v5h5"/></svg>';
+function bottom(extra){return '<div class="bottombar"><div>'+(extra||'')+'</div><button class="reset2" type="button" data-reset>'+RESET_SVG+'Reset</button></div>'}
+function setView(v,focusSel){
+ ST.view=v;hero.classList.toggle('compact',v!=='home');
+ render();
+ var h=app.querySelector('[data-focus]');if(h&&focusSel!==false)h.focus();
+ window.scrollTo({top:0});
+}
+function render(){
+ if(ST.view==='home')homeView();
+ else if(ST.view==='brief')briefView();
+ else if(ST.view==='play')playView();
+ else if(ST.view==='plan')planView();
+ else if(ST.view==='result')resultView();
+ app.querySelectorAll('[data-reset]').forEach(function(b){b.onclick=doReset});
+}
+function doReset(){memClear();fresh();setView('home');say('Reset. Your practice history is cleared and you are back at the list of situations.')}
+
+
+/* HOME */
+function homeView(){
+ var h='<h2 id="h" tabindex="-1" data-focus>What are you dealing with?</h2><p class="sub">Choose an area, then the situation closest to yours.</p>'+
+ '<ol class="how" aria-label="How this guide works"><li><span class="n" aria-hidden="true">1</span><span><b>Choose</b><span class="t">Pick the situation closest to yours.</span></span></li><li><span class="n" aria-hidden="true">2</span><span><b>Practise</b><span class="t">At each of five steps, choose the line you would really say. You see how the other person reacts, and why.</span></span></li><li><span class="n" aria-hidden="true">3</span><span><b>Take your plan</b><span class="t">After one practice, a ready plan opens for that situation. Copy it for the real conversation.</span></span></li></ol><p class="howp">This is preparation, not a test. There is no pass or fail.</p>'+
+ '<div class="filters" role="group" aria-label="Areas of people management">';
+ Object.keys(CATS).forEach(function(k){h+='<button type="button" class="f" data-c="'+k+'" aria-pressed="'+(ST.cat===k)+'">'+CATS[k]+'</button>'});
+ h+='</div><h3 class="areah" id="areah" tabindex="-1"></h3><p class="count" id="count" role="status"></p><ul class="grid" id="grid"></ul>'+
+ bottom('');
+ app.innerHTML=h;
+ app.querySelectorAll('.f').forEach(function(b){b.onclick=function(){ST.cat=b.dataset.c;app.querySelectorAll('.f').forEach(function(x){x.setAttribute('aria-pressed',x.dataset.c===ST.cat)});grid();var t=$('areah');t.scrollIntoView({block:'start'});t.focus()}});
+ grid();
+}
+function grid(){
+ var list=S.filter(function(s){return s.cat===ST.cat});
+ $('areah').textContent=ST.cat?CATS[ST.cat]:'';$('areah').style.display=ST.cat?'':'none';
+ $('count').textContent=ST.cat?list.length+(list.length===1?' situation':' situations'):'Choose an area above to see its situations.';
+ $('grid').innerHTML=list.map(function(s){return '<li><button type="button" class="sc" data-i="'+s.id+'"><span class="cat">'+CATS[s.cat]+'</span><b>'+esc(s.title)+'</b><span class="d">'+esc(s.blurb)+'</span></button></li>'}).join('');
+ $('grid').querySelectorAll('.sc').forEach(function(b){b.onclick=function(){ST.sc=S[+b.dataset.i];setView('brief')}});
+}
+
+/* BRIEF */
+function briefView(){
+ var s=ST.sc,L=LOOKS[s.id%LOOKS.length],known=memKnown(s.id);
+ var h='<button class="back" type="button" id="bk"><span aria-hidden="true">←</span> All situations</button>'+
+ '<div class="brief"><div class="cast"><div class="art">'+avatar('neutral',L,G[s.name])+'</div><div><div class="who">'+esc(s.name)+'<span>'+esc(s.role)+'</span></div></div></div>'+
+ '<div class="card"><span class="cat">'+CATS[s.cat]+'</span><h2 id="h" tabindex="-1" data-focus style="margin-top:10px">'+esc(s.title)+'</h2><p class="narr" style="margin-top:10px;font-size:1.1rem;color:var(--ink)">'+esc(s.intro)+'</p>'+
+ (s.serious?'<div class="warn" role="note"><b>Serious matter</b><p>'+SER+'</p></div>':'')+
+ '<ul class="facts"><li><b>Your goal</b>Leave with a clear shared plan and the relationship intact.</li><li><b>Your method</b>Situation, Behaviour, Impact, then listen, then agree a next step.</li></ul>'+
+ (known?'<p class="nudge" id="nd"><b>You know the pattern.</b> Jump to the plan, or practise again to sharpen your instinct.</p><div class="btns"><button class="btn p" type="button" id="pl">Show me the plan</button><button class="btn p" type="button" id="pr">Practise again</button></div>':'<div class="btns"><button class="btn p" type="button" id="pr">Practise this conversation</button></div><p class="nudge" id="nd"><b>Practise first.</b> You will see where your instinct lands. The plan unlocks when you finish.</p>')+'</div></div>'+bottom('');
+ app.innerHTML=h;
+ $('bk').onclick=function(){setView('home')};
+ $('pr').onclick=function(){ST.step=0;ST.trust=4;ST.clar=2;ST.score=0;ST.picks=[];ST.run=null;ST.order=null;setView('play')};
+ if($('pl'))$('pl').onclick=function(){setView('plan')};
+}
+
+/* PLAY */
+function meter(id,label,val,cls){var s='';for(var i=0;i<10;i++)s+='<i'+(i<val?' class="on"':'')+'></i>';
+ return '<div class="lab"><span id="'+id+'l">'+label+'</span><span>'+val+' / 10</span></div><div class="seg '+cls+'" role="meter" aria-labelledby="'+id+'l" aria-valuemin="0" aria-valuemax="10" aria-valuenow="'+val+'" aria-valuetext="'+val+' out of 10">'+s+'</div>'}
+function castHtml(s,mood,text,who){var L=LOOKS[s.id%LOOKS.length];
+ return '<div class="cast"><div class="art">'+avatar(mood,L,G[s.name])+'</div><div><div class="who">'+esc(s.name)+'<span>'+esc(s.role)+'</span></div><span class="mood">Looks '+faceP(mood).label.toLowerCase()+'</span></div><div class="bubble"><small>'+who+'</small>&ldquo;'+esc(text)+'&rdquo;</div></div>'}
+function hudHtml(sc,i){return '<div class="hud"><div class="where">Step '+(i+1)+' of 5<small>'+esc(sc.n)+'</small></div><div class="meters"><div class="meter">'+meter('mt','Trust',ST.trust,'trust')+'</div><div class="meter">'+meter('mc','Clarity',ST.clar,'clar')+'</div></div><button class="helpbtn" id="hb" type="button" aria-expanded="'+ST.help+'" aria-controls="hp">Help</button></div>'+
+ '<div class="help" id="hp"'+(ST.help?'':' hidden')+'><strong>How this works</strong><ul><li>Read the situation, then choose what you would say. There is no timer.</li><li>Trust shows how safe the other person feels. Clarity shows how well they understand the issue and the next step.</li><li>After each choice you see their reply and why it worked or did not.</li><li>Use Tab to move and Enter or Space to choose. Reset is at the bottom right of every screen.</li></ul></div>'}
+function playView(){
+ var s=ST.sc,STP=runSteps(s),i=ST.step,sc=STP[i];
+ ST.order=ST.order&&ST.order.step===i?ST.order:{step:i,o:shuffle([0,1,2])};
+ var h='<button class="back" type="button" id="bk"><span aria-hidden="true">←</span> Leave this practice</button>'+hudHtml(sc,i)+
+ '<div class="play">'+castHtml(s,sc.mood,sc.line,esc(s.name))+'<div class="card scene"><p class="tagline">'+esc(s.title)+'</p><h2 id="h" tabindex="-1" data-focus>'+esc(sc.n)+'</h2><p class="narr" style="margin-top:8px">'+esc(sc.narr)+'</p><p style="margin-top:16px;font-weight:700;font-size:1.15rem" id="pm">'+esc(sc.prompt)+'</p>'+(i===0?'<p class="hint">Choose the line you would really say. Each choice shows how the other person reacts, and why.</p>':'')+'<div class="choices" role="group" aria-labelledby="pm">';
+ ST.order.o.forEach(function(ix,n){h+='<button type="button" class="choice" data-i="'+ix+'"><span class="k" aria-hidden="true">'+'ABC'.charAt(n)+'</span><span>'+esc(sc.ch[ix].t)+'</span></button>'});
+ h+='</div></div></div>'+bottom('');
+ app.innerHTML=h;wirePlay();
+ $('bk').onclick=function(){setView('brief')};
+ app.querySelectorAll('.choice').forEach(function(b){b.onclick=function(){choose(+b.dataset.i)}});
+}
+function wirePlay(){var hb=$('hb');if(hb)hb.onclick=function(){ST.help=!ST.help;$('hp').hidden=!ST.help;hb.setAttribute('aria-expanded',ST.help)}}
+function choose(ix){
+ var s=ST.sc,STP=runSteps(s),i=ST.step,sc=STP[i],c=sc.ch[ix],r=RATE[c.q];
+ var t0=ST.trust,c0=ST.clar;
+ ST.trust=clamp(ST.trust+c.tr);ST.clar=clamp(ST.clar+c.cl);ST.picks.push({i:i,ix:ix,q:c.q});ST.score+=PTS[c.q];
+ var dT=ST.trust-t0,dC=ST.clar-c0,last=i===STP.length-1;
+ function d(n,l){return '<span>'+l+' '+(n>0?'+'+n:n===0?'no change':n)+'</span>'}
+ var h='<button class="back" type="button" id="bk"><span aria-hidden="true">←</span> Leave this practice</button>'+hudHtml(sc,i)+
+ '<div class="play">'+castHtml(s,c.mood,c.say,esc(s.name)+' replies')+'<div class="card scene"><p class="tagline">'+esc(s.title)+'</p><h2 tabindex="-1">'+esc(sc.n)+'</h2><p class="narr" style="margin-top:8px">You said:</p><p class="said">&ldquo;'+esc(c.t)+'&rdquo;</p>'+
+ '<div class="fb '+c.q+'"><div class="rate"><i aria-hidden="true"><b>'+r.s+'</b></i><span id="fbh" tabindex="-1" data-focus>'+r.l+': '+esc(c.tag)+'</span></div><p>'+esc(c.why)+'</p><div class="deltas">'+d(dT,'Trust')+d(dC,'Clarity')+'</div></div>'+
+ '<button type="button" class="btn p next" id="next">'+(last?'See how it ended':'Next step')+'</button></div></div>'+bottom('');
+ app.innerHTML=h;wirePlay();
+ $('fbh').focus();
+ say(r.l+'. '+s.name+' says: '+c.say+' Trust '+ST.trust+' out of 10. Clarity '+ST.clar+' out of 10.');
+ $('bk').onclick=function(){setView('brief')};
+ app.querySelectorAll('[data-reset]').forEach(function(b){b.onclick=doReset});
+ $('next').onclick=function(){if(last)setView('result');else{ST.step++;setView('play')}};
+}
+
+/* PLAN (job aid) */
+function planParts(s){var p=P(s),id=s.id;return [
+ {n:'Open the conversation',say:det(p.openBest,id),avoid:det(p.openWeak,id),tip:'Choose a private moment. Name the topic and invite their view first.'},
+ {n:'State the situation and behaviour',say:s.sb,avoid:det(p.sbWeak,id),tip:'Facts only: when, where, what you saw or heard. No labels and no "always" or "never".'},
+ {n:'Explain the impact',say:s.impact,avoid:det(p.impWeak,id)[0],tip:'Describe the effect on the work, the customer or the team.'},
+ {n:'Ask and listen',say:det(p.lisBest,id),avoid:det(p.lisWeak,id),tip:'They might say: "'+s.reason+'" Listen without interrupting, then ask again.'},
+ {n:'Agree the next step',say:det(p.cloLead,id)+s.plan,avoid:det(p.cloWeak,id),tip:'Name the action, who does it, by when, and when you will check in.'}]}
+function planText(s){var p=planParts(s);return s.title+' ('+s.name+', '+s.role+')\n\n'+p.map(function(x,i){return (i+1)+'. '+x.n+'\n'+x.say}).join('\n\n')}
+function planHtml(s){
+ var p=planParts(s);
+ return (s.serious?'<div class="warn" role="note"><b>Serious matter</b><p>'+SER+'</p></div>':'')+
+ '<ol class="plan" id="planbox">'+p.map(function(x,i){return '<li><div class="pn"><i aria-hidden="true">'+(i+1)+'</i>'+esc(x.n)+'</div><p class="say"><small>You could say</small>&ldquo;'+esc(x.say)+'&rdquo;</p><p class="avoid"><small>Avoid</small><span>&ldquo;'+esc(x.avoid)+'&rdquo;</span></p><p class="tip">'+esc(x.tip)+'</p></li>'}).join('')+'</ol>'+
+ '<div class="btns"><button class="btn p" type="button" id="cp">Copy this plan</button></div><p class="copied" id="cpm" role="status"></p>'
+}
+function wireCopy(s){var b=$('cp');if(!b)return;b.onclick=function(){
+ var t=planText(s),m=$('cpm');
+ function ok(){m.className='copied ok';m.innerHTML='<span aria-hidden="true">&#10003;</span> Copied. You can paste it now.'}
+ function bad(){m.className='copied';m.textContent='Could not copy on this device. Please select the plan text and copy it.'}
+ function legacy(){try{var ta=document.createElement('textarea');ta.value=t;ta.setAttribute('readonly','');ta.style.cssText='position:fixed;top:0;left:0;opacity:0';document.body.appendChild(ta);ta.select();ta.setSelectionRange(0,t.length);var r=document.execCommand('copy');document.body.removeChild(ta);r?ok():bad()}catch(e){bad()}}
+ try{if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t).then(ok,legacy)}else legacy()}catch(e){legacy()}}}
+function planView(){
+ var s=ST.sc;
+ app.innerHTML='<button class="back" type="button" id="bk"><span aria-hidden="true">←</span> Back to this situation</button><span class="cat">'+CATS[s.cat]+'</span><h2 id="h" tabindex="-1" data-focus style="margin-top:8px">Plan: '+esc(s.title)+'</h2><p class="sub">A ready conversation plan with '+esc(s.name)+' ('+esc(s.role)+'). Change the details to fit your real situation.</p>'+planHtml(s)+
+ '<div class="btns"><button class="btn" type="button" id="pr2">Practise this conversation</button><button class="btn" type="button" id="al">Pick another situation</button></div>'+bottom('');
+ $('bk').onclick=function(){setView('brief')};
+ $('pr2').onclick=function(){ST.step=0;ST.trust=4;ST.clar=2;ST.score=0;ST.picks=[];ST.run=null;ST.order=null;setView('play')};
+ $('al').onclick=function(){setView('home')};
+ wireCopy(s);
+}
+
+/* RESULT */
+function resultView(){
+ var s=ST.sc;memMark(s.id);
+ var STP=runSteps(s),k=ST.score>=8?'great':ST.score>=5?'mixed':'poor',e=ENDS[k];
+ var h='<div class="endtop"><p class="eyebrow">Practice complete: '+esc(s.title)+'</p><h2 id="h" tabindex="-1" data-focus>'+e.h+'</h2><p>'+esc(s.name)+' '+e.p+'</p><div class="score"><div><b>'+ST.score+'</b> of 10 points</div><div><b>'+ST.trust+'</b> / 10 trust</div><div><b>'+ST.clar+'</b> / 10 clarity</div></div></div>'+
+ '<h3 class="h3">Your conversation</h3><ol class="recap">';
+ ST.picks.forEach(function(p){var sc=STP[p.i],c=sc.ch[p.ix],best=sc.ch.filter(function(x){return x.q==='best'})[0];
+  h+='<li><div class="rt"><span>Step '+(p.i+1)+': '+esc(sc.n)+'</span><span class="pill '+c.q+'">'+RATE[c.q].l+'</span></div><q>You said: &ldquo;'+esc(c.t)+'&rdquo;</q>'+(c.q==='best'?'':'<p class="better">Stronger: &ldquo;'+esc(best.t)+'&rdquo;</p>')+'</li>'});
+ h+='</ol><h3 class="h3">Your plan for the real conversation</h3>'+planHtml(s)+
+ '<div class="btns"><button class="btn p" type="button" id="again">Try this one again</button><button class="btn" type="button" id="al">Pick another situation</button></div>'+bottom('');
+ app.innerHTML=h;
+ $('again').onclick=function(){ST.step=0;ST.trust=4;ST.clar=2;ST.score=0;ST.picks=[];ST.run=null;ST.order=null;setView('play')};
+ $('al').onclick=function(){setView('home')};
+ wireCopy(s);
+}
+render();
+})();
+</script>
+</body>
+</html>
