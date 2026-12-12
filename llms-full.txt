@@ -25,7 +25,7 @@ URL: https://sutapadas.in/about.html
 
 ## Hi, I'm Sutapa.
 I started in the classroom, working across K-12 schools for years. Planning lessons and curriculum, building assessments and conducting upskilling sessions and seminars for co-workers gradually led me towards instructional design.
-Today, I design and deliver meaningful course content and training for educators and school leaders, from certification courses to AI-assisted microlessons.
+Today, I design and deliver meaningful course content and training for adult professionals, from certification courses to AI-assisted microlessons.
 I aim to drive better learning outcomes by designing purposeful, learner-centred experiences that motivate learners and improve their performance.
 - English
 - Hindi
@@ -229,7 +229,7 @@ URL: https://sutapadas.in/experience.html
 ## From classrooms to course design.
 
 ## Instructional Designer & Trainer
-- Design and develop training course modules for adult learners using ADDIE in collaboration with subject matter experts.
+- Design and develop training course modules for educators and school leaders using ADDIE in collaboration with subject matter experts.
 - Design certification courses from start to finish, with module structure, assessments, pass criteria and learner progress tracking.
 - Write learning objectives using Bloom's Taxonomy to define what learners should achieve and how their success is measured.
 - Conduct training needs analysis and curriculum mapping to define scope and performance gaps.
