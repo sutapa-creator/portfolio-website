@@ -71,7 +71,7 @@
 <div class="as-video"><video id="asv" controls preload="metadata" poster="articulate-poster.jpg" playsinline><source src="articulate-walkthrough.mp4" type="video/mp4">Your browser cannot play this video.</video></div>
 <div class="as-music"><button type="button" id="asmusic" aria-pressed="false"><span class="mi" aria-hidden="true">&#9835;</span> <span id="asmt">Play background music</span></button><span class="as-mnote" id="asmn">Soft music starts when you play the video.</span></div>
 <audio id="asm" src="articulate-bg-music.mp3" loop preload="auto"></audio>
-<p class="as-note">Screen recording of the course in Rise 360 preview (about 2 min 17 s). Built in a free trial of Articulate 360, so the &ldquo;Powered by Articulate&rdquo; mark appears in the course. The presenter video and narration in the course were created with Articulate 360&rsquo;s built-in AI tools.</p>
+<p class="as-note">Screen recording of the course in Rise 360 preview (about 2 min 15 s). Built in a free trial of Articulate 360, so the &ldquo;Powered by Articulate&rdquo; mark appears in the course. The presenter video and narration in the course were created with Articulate 360&rsquo;s built-in AI tools.</p>
 </div>
 <div class="as-card"><h2>Jump to a part</h2>
 <ul class="as-ch" id="asch">
@@ -81,8 +81,8 @@
 <li><button data-t="28"><time>0:28</time><span>Check Your Understanding (sorting activity)</span></button></li>
 <li><button data-t="49"><time>0:49</time><span>Summary</span></button></li>
 <li><button data-t="56"><time>0:56</time><span>Opening section with presenter video</span></button></li>
-<li><button data-t="95"><time>1:35</time><span>Tablet and mobile preview</span></button></li>
-<li><button data-t="130"><time>2:10</time><span>Back to desktop view</span></button></li>
+<li><button data-t="92"><time>1:32</time><span>Tablet and mobile preview</span></button></li>
+<li><button data-t="128"><time>2:08</time><span>Back to desktop view</span></button></li>
 </ul></div>
 </div>
 <div class="as-facts">
@@ -96,7 +96,7 @@
 </main>
 <footer><div class="wrap"><ul class="flinks"><li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li><li><a href="formats.html">Formats</a></li><li><a href="handouts.html">Handouts</a></li><li><a href="services.html">Services</a></li><li><a href="theories-and-frameworks.html">Theories and Frameworks</a></li><li><a href="experience.html">Experience</a></li><li><a href="education.html">Education</a></li><li><a href="contact.html">Get in Touch</a></li></ul>Sutapa Das &middot; Learning Designer &amp; Trainer<br><button id="theme" aria-label="Switch between light and dark theme">Light / Dark</button></div></footer>
 <script>(function(){var v=document.getElementById('asv'),m=document.getElementById('asm'),b=document.getElementById('asmusic'),t=document.getElementById('asmt'),n=document.getElementById('asmn');if(!v||!m||!b)return;
-var SEG=[[63.4,88.95]],FULL=0.55,LOW=0.07,want=true,begun=false,ctx=null,gain=null,graph=false;
+var SEG=[[63.4,87.3]],FULL=0.55,LOW=0.07,want=true,begun=false,ctx=null,gain=null,graph=false;
 function talking(){if(v.paused||v.ended)return false;var c=v.currentTime;for(var i=0;i<SEG.length;i++){if(c>=SEG[i][0]-0.2&&c<=SEG[i][1]+0.1)return true}return false}
 function level(){return talking()?LOW:FULL}
 function apply(tc){var x=level();b.dataset.level=x<FULL?'low':'full';if(gain){gain.gain.setTargetAtTime(x,ctx.currentTime,tc||0.25)}else{m.volume=x}}
