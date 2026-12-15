@@ -34,7 +34,7 @@ I aim to drive better learning outcomes by designing purposeful, learner-centred
 ### Classroom Grounded
 teaching experience that shapes how I design for teachers and teams
 
-### Multi-Format Design
+### Modes of Learning Delivery
 
 ### Frameworks I Design
 course frameworks built from scratch around each training need, grounded in ADDIE and SAM, with impact measured through Kirkpatrick and the Success Case Method
@@ -44,13 +44,13 @@ AI-based modules, microlessons and video design, with cloned-voice narration
 
 ---
 
-# Formats
+# Modalities
 URL: https://sutapadas.in/formats.html
 
 
-## Four learning formats, one design process.
-I plan, build and deliver learning in the format the learner needs. Pick a format to see how I work and what I use.
-Tap a format to see how I work.
+## Multiple modes of learning, each with its own design approach.
+I plan, build and deliver learning in the modality the learner needs, across different modalities of learning. Pick a modality to see how I work and what I use.
+Tap a modality to see how I work.
 
 ## Certification Course Design
 
@@ -97,20 +97,20 @@ I script speaker notes with AI, review the output critically, narrate with a clo
 
 ---
 
-# Handouts
+# Learner Resources
 URL: https://sutapadas.in/handouts.html
 
 
-## After every webinar, a handout learners can actually use.
+## After every webinar, a resource learners can actually use.
 For each session I build an interactive web page on the same topic. People who attended can revisit it. People who missed the session can work through it and get the full idea of what was discussed.
 
-## Handout link goes here
+## Learner resource link goes here
 An interactive page built from one of my webinar sessions.
 
-## Handout link goes here
+## Learner resource link goes here
 An interactive page built from one of my webinar sessions.
 
-## Handout link goes here
+## Learner resource link goes here
 An interactive page built from one of my webinar sessions.
 
 ---
@@ -138,21 +138,21 @@ Learners
 Professionals who move through the programme in sequence.
 
 ## Curriculum and content review
-A careful read of your existing material for alignment, clarity, assessment quality and engagement. You get clear, practical feedback and suggested fixes, not a vague opinion.
+A structured review of your existing material for alignment, clarity, assessment quality and engagement. You get clear, practical feedback and suggested fixes, not a vague opinion.
 Best for
 EdTech companies, corporate L&D or talent development teams, publishers and educational institutions with content that already exists but is not working as well as it should.
 Learners
 Professionals who use the material today, from new hires to experienced staff.
 
 ## In-person training sessions
-Hands-on workshops and training sessions shaped by Gagné's Nine Events and adult learning principles, with discussion, practice and feedback built in.
+Hands-on ILT workshops and training sessions shaped by Gagné's Nine Events and adult learning principles, with discussion, practice and feedback built in.
 Best for
 Corporate L&D or talent development teams, EdTech companies and educational institutions that want a facilitator in the room.
 Learners
 Professionals and leaders who learn best by doing.
 
 ## Live webinars and virtual training
-Interactive online sessions with polls, shared boards and quick checks, planned around learning objectives and followed by a feedback round.
+Interactive VILT sessions with polls, shared boards and knowledge checks, planned around learning objectives and followed by a feedback round.
 Best for
 EdTech companies, corporate L&D or talent development teams, educational institutions and communities that run regular online sessions.
 Learners
@@ -172,7 +172,7 @@ EdTech companies, corporate L&D or talent development teams and educational inst
 Learners
 Busy professionals who learn in short bursts.
 
-## Interactive handouts and web tools
+## Interactive learner resources and web tools
 After a session, I turn the topic into an interactive web page that learners can click through, so the learning continues after the call ends.
 Best for
 Trainers, webinar hosts, corporate L&D or talent development teams, EdTech companies and educational institutions who want their sessions to keep working.
@@ -206,7 +206,7 @@ URL: https://sutapadas.in/theories-and-frameworks.html
 - 1 Learning need Needs analysis and objectives
 - 2 Purposeful design Frameworks guide every choice
 - 3 Learner engagement Activities, polls, practice
-- 4 Practical tools The right tool for the format
+- 4 Practical tools The right tool for each modality
 - 5 Evaluation Feedback and data close the loop
 - ADDIE
 - SAM
@@ -230,15 +230,15 @@ URL: https://sutapadas.in/experience.html
 
 ## Instructional Designer & Trainer
 - Design and develop training course modules for educators and school leaders using ADDIE in collaboration with subject matter experts.
-- Design certification courses from start to finish, with module structure, assessments, pass criteria and learner progress tracking.
+- Design certification courses from start to finish, with module structure, assessments, success criteria and learner progress tracking.
 - Write learning objectives using Bloom's Taxonomy to define what learners should achieve and how their success is measured.
 - Conduct training needs analysis and curriculum mapping to define scope and performance gaps.
-- Deliver live and virtual training, using Gagné's Nine Events to keep virtual sessions structured and engaging.
-- Build blended and screencast-narrated courses and AI-based microlessons, from storyboard and scripts to the published module, with every output reviewed for accuracy and learner level.
-- Create job aids and learner resources for my sessions, such as interactive handouts, checklists and reflective workbook tasks.
-- Evaluate training with Kirkpatrick's 4 Levels and improve courses using learner data.
+- Facilitate live (ILT) and virtual (VILT) training, using Gagné's Nine Events to keep virtual sessions structured and engaging.
+- Build blended and screencast-narrated courses and AI-based microlessons, from storyboard and scripts to the published module, with a human in the loop reviewing every output for accuracy and learner level.
+- Create job aids and learner resources for my sessions, such as interactive guides, checklists and reflective workbook tasks.
+- Evaluate training with Kirkpatrick's 4 Levels and improve courses using learning analytics.
 - Built course frameworks from scratch for different training needs, each with four to six course modules and based on established instructional design models.
-- Work with SMEs, reviewers and programme leads, and review colleagues' and juniors' content for accuracy.
+- Work with SMEs, reviewers and stakeholders through review cycles, and review colleagues' and juniors' content for accuracy.
 
 ## Professional Communication Skill Trainer (Freelance)
 - Delivered live, structured communication-skills training to working adults, one-to-one and in groups, focused on workplace communication.
