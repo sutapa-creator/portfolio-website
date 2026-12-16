@@ -43,11 +43,11 @@ h1.title,h2.title{font-size:clamp(2rem,4.6vw,3.2rem);font-weight:800;margin-top:
 /* nav */
 body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:60}
 .nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:50;background:var(--bg);border-bottom:1px solid var(--line)}
-.nav .wrap{display:flex;align-items:center;gap:12px;height:64px}
-.brand{font-family:var(--f-display);font-weight:800;font-size:1.15rem;text-decoration:none;white-space:nowrap;display:flex;align-items:center;gap:10px;min-height:44px;min-width:44px}
+.nav .wrap{display:flex;align-items:center;gap:12px;height:64px;max-width:1320px}
+.brand{font-family:var(--f-display);font-weight:800;font-size:1.15rem;text-decoration:none;white-space:nowrap;display:flex;align-items:center;gap:10px;min-height:44px;min-width:44px;flex-shrink:0}
 .brand i{width:auto;height:auto;background:none;border-radius:0;display:inline-block;color:#000;font-family:"Playfair Display",Georgia,serif;font-weight:700;font-style:normal;font-size:1.7rem;letter-spacing:.04em;line-height:1}
 .links{display:flex;gap:2px;margin-left:auto}
-.links a{text-decoration:none;font-size:.9rem;font-weight:500;padding:0 13px;min-height:44px;display:inline-flex;align-items:center;border-radius:999px;white-space:nowrap;color:var(--muted);transition:background .2s,color .2s}
+.links a{text-decoration:none;font-size:.9rem;font-weight:500;padding:0 10px;min-height:44px;display:inline-flex;align-items:center;border-radius:999px;white-space:nowrap;color:var(--muted);transition:background .2s,color .2s}
 .links a.on{background:var(--violet-d);color:#fff}
 .tools{display:flex;gap:6px;align-items:center}
 .ibtn{width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:var(--surface);color:var(--ink);display:grid;place-items:center;cursor:pointer;padding:0}
@@ -60,7 +60,7 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .menubtn[aria-expanded="true"] .bars i:nth-child(2){opacity:0}
 .menubtn[aria-expanded="true"] .bars i:nth-child(3){top:5.75px;transform:rotate(-45deg)}
 @media(hover:hover){.links a:hover{color:var(--ink);background:var(--violet-soft)}.ibtn:hover{border-color:var(--violet)}}
-@media(max-width:1100px){.links{display:none}.menubtn{display:grid}.tools{margin-left:auto}}
+@media(max-width:1199px){.links{display:none}.menubtn{display:grid}.tools{margin-left:auto}}
 @media(max-width:480px){.brand span{display:none}}
 
 /* drawer (opens from the right so a thumb can reach it) */
